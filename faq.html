@@ -6,17 +6,22 @@
 <meta name="theme-color" content="#0a0c1c" />
 <title>FAQ - Sleep Stats</title>
 <meta name="description" content="Sleep Stats FAQ: answers about devices, privacy, how the readings are worked out, the one-time purchase, and troubleshooting." />
-<link rel="canonical" href="https://sleepstats.app/faq.html" />
+<link rel="canonical" href="https://sleepstats.app/faq" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Sleep Stats" />
-<meta property="og:url" content="https://sleepstats.app/faq.html" />
+<meta property="og:url" content="https://sleepstats.app/faq" />
 <meta property="og:title" content="FAQ - Sleep Stats" />
 <meta property="og:description" content="Answers about devices, privacy, how the readings are worked out, the one-time purchase, and troubleshooting." />
 <meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="FAQ - Sleep Stats" />
+<meta name="twitter:description" content="Answers about devices, privacy, how the readings are worked out, the one-time purchase, and troubleshooting." />
 <meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
 
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="512x512" href="img/app-icon-512.png" />
@@ -24,6 +29,169 @@
 <link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="styles.css" />
+<!-- site:jsonld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://sleepstats.app/faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Sleep Stats?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sleep Stats is a sleep observatory for iPhone and Apple Watch. It reads the data your devices already record in Apple Health and turns it into a set of calm instruments: a sleep score, sleep stages, recovery, strain, body battery, sleep debt, consistency, overnight vitals and a bedtime for tonight."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I need to use it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An iPhone with iOS 17 or later and Apple Health set up (the home screen widgets need iOS 18). For sleep stages, heart rate and HRV, wear an Apple Watch with watchOS 10 or later to bed. The app asks for permission to read your Health data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an Apple Watch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For the full picture (sleep stages, overnight heart rate, HRV and respiratory rate) yes: an Apple Watch worn at night gives the richest data. If you track sleep another way that writes to Apple Health, Sleep Stats shows whatever is there, but some readings may be limited without a watch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an Android or web version?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not at the moment. Sleep Stats is built directly on Apple Health and the Apple Watch, so it is for iPhone and Apple Watch only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my health data private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Sleep Stats reads from Apple Health and does its math on your device. There is no Sleep Stats account, no cloud database of your health data, and no third-party advertising or analytics tracking. The details are in our Privacy Policy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account or an internet connection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No account is needed, and the app works offline. A connection is used only for things like downloading the app and App Store purchases, never to upload your health data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I export my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sleep Stats has no export of its own. Your sleep and health data already lives in Apple Health, and you can export all of it from the Health app: tap your profile picture, then Export All Health Data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I revoke health permissions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open Settings → Health → Data Access & Devices → Sleep Stats and turn off any categories you want to revoke. The related readings simply stop showing in the app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the sleep score worked out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The sleep score is a rating from 0 to 100, built from duration, restorative sleep (time in deep and REM), efficiency (time asleep against time in bed), and your heart rate and breathing in the night. The Sleep score screen shows how each factor did. The score shows whether the night actually restored you, not just how long you were in bed. It is an estimate, not a clinical measurement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are recovery, strain and body battery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Recovery compares last night's HRV and resting heart rate with your own baseline. Strain estimates how hard your day was on your heart, with a target range for the day. Body battery shows how much energy you have left through the day, read from your HRV. Together they tell you whether to push, hold or rest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are sleep debt and consistency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sleep debt is the difference between the sleep you needed and the sleep you got over the last 14 days, shown on a balance. Consistency shows how steady your bedtime and wake time are over 14 days, on a 24 hour dial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the bedtime for tonight work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sleep Stats starts from your sleep goal, adds time for your recent sleep debt and the day's activity, and gives you one target sleep for tonight. It then counts back from your wake time, so you get a real bedtime instead of a guess."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my score different from another app or from Apple Health?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every app uses its own model and weighting, and sleep stages from a wrist sensor are an estimate. Small differences between apps are normal. Use Sleep Stats to see your trends over time, rather than to compare one night with another tool."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is free, and what is in Premium?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sleep Stats is free to download, and every new user gets 3 days of full access: the whole observatory, no card needed. After that, a single one-time purchase unlocks Premium for good. The app marks what is Premium, so you can see the split before you buy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this a subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You pay once and keep Premium for good. There is nothing to cancel and no renewal to forget. The 3 days of full access simply end on their own; you are never charged automatically. See the purchase terms for details. Subscribed before we went pay-once? Your subscription keeps working; you can cancel it at any time in Settings → your name → Subscriptions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I restore a purchase, or get a refund?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use Restore purchases in the app's Settings to turn Premium on again on a new device. Refunds are handled by Apple: ask for one at reportaproblem.apple.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My widget or watch complication is not updating.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Widgets refresh in the background and can lag behind by design. Open the app once to force a fresh read, check that Sleep Stats still has Health permission, and make sure Background App Refresh is on in iOS Settings. If it still happens, let us know."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The app says it has no data.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That usually means no sleep is recorded yet for the period, or a Health permission is off. Wear your Apple Watch to bed, then check Settings → Health → Data Access & Devices → Sleep Stats and turn on the categories you want. New data appears after your next synced night."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email contact@sleepstats.app or go to our contact page. We read every message."
+      }
+    }
+  ]
+}
+</script>
+<!-- /site:jsonld -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -249,6 +417,7 @@
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
       </div>
+      <!-- site:learn --><!-- /site:learn -->
       <div class="footer__col">
         <h2 class="label label--quiet">Works with</h2>
         <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>

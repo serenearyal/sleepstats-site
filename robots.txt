@@ -1,0 +1,5 @@
+# Sleep Stats - every page may be read and indexed.
+User-agent: *
+Allow: /
+
+Sitemap: https://sleepstats.app/sitemap.xml

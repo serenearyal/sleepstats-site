@@ -1,0 +1,25 @@
+# Sleep Stats
+
+> Sleep Stats is an app for iPhone and Apple Watch. It reads the sleep that an Apple Watch records in Apple Health and turns it into a set of instruments: a sleep score, recovery, strain, body battery, sleep debt and a bedtime for tonight. All of the math runs on the iPhone.
+
+Facts:
+
+- App Store name: SleepStats: Tracker & Recovery. App Store link: https://apps.apple.com/app/id6745151137
+- Needs an iPhone with iOS 17 or later and an Apple Watch that is worn at night.
+- Instruments: sleep score, recovery, strain, body battery, sleep debt, a bedtime for tonight, sleep stages, HRV and vitals, the Almanac (history and trends), home screen and lock screen widgets, and an Apple Watch app.
+- Price model: free to download, with 3 days of full access for everyone and no card. Then pay once and keep every feature. No subscription, nothing renews.
+- Privacy: no account, no server, no tracking, no analytics SDK. Health data stays on the iPhone and in Apple Health. The App Store privacy label is "Data Not Collected".
+- Made by one independent developer.
+- Sleep Stats is a wellness app, not a medical device. It does not diagnose or treat any condition.
+
+## Pages
+
+- [Home](https://sleepstats.app/): what the app does, instrument by instrument
+- [FAQ](https://sleepstats.app/faq): devices, privacy, how the readings are worked out, and the one-time purchase
+- [Privacy policy](https://sleepstats.app/privacy): what the app reads and where the data stays
+- [Terms of service](https://sleepstats.app/terms): the agreement, the health disclaimer and the purchase terms
+- [Contact](https://sleepstats.app/contact): one inbox, read by a person
+
+## Optional
+
+- [Cancel your WHOOP](https://sleepstats.app/cancel-whoop): a calculator of what a WHOOP membership costs over time
