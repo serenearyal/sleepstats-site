@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>Sleep Stats - A sleep observatory for Apple Watch</title>
+<meta name="description" content="Sleep Stats turns the sleep your Apple Watch records into a set of instruments: sleep score, recovery, strain, body battery, sleep debt and a bedtime for tonight. Your health data stays on your iPhone." />
+<link rel="canonical" href="https://sleepstats.app/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/" />
+<meta property="og:title" content="Sleep Stats - A sleep observatory for Apple Watch" />
+<meta property="og:description" content="Sleep score, recovery, strain, body battery, sleep debt and a bedtime for tonight, read from your Apple Watch. Your health data stays on your iPhone." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Sleep Stats - A sleep observatory for Apple Watch" />
+<meta name="twitter:description" content="Sleep score, recovery, strain, body battery, sleep debt and a bedtime for tonight, read from your Apple Watch. Your health data stays on your iPhone." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+<link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="#top" aria-label="Sleep Stats, back to top">
+    <img src="img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#instruments">Instruments</a></li>
+      <li><a href="#stages">Stages</a></li>
+      <li><a href="#bedtime">Bedtime</a></li>
+      <li><a href="#almanac">Almanac</a></li>
+      <li><a href="#privacy">Privacy</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="label" data-appear><span class="lamp" aria-hidden="true"></span>A sleep observatory for Apple Watch</p>
+      <h1 class="display" id="hero-title" data-appear style="--i:1">Read the quiet hours of your body.</h1>
+      <p class="lede" data-appear style="--i:2">Sleep Stats turns the sleep your Apple Watch records into a set of instruments: a sleep score, recovery, strain, body battery, sleep debt and a bedtime for tonight. All of it is worked out on your iPhone.</p>
+      <div class="hero__actions" data-appear style="--i:3">
+        <a class="btn-gold" href="https://apps.apple.com/app/id6745151137">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+          <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+        </a>
+        <a class="btn-quiet" href="#instruments">See the instruments
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <dl class="facts" data-appear style="--i:4">
+        <div><dt class="label label--quiet">On your device</dt><dd>No account, no server, no tracking.</dd></div>
+        <div><dt class="label label--quiet">Pay once</dt><dd>3 days of full access free. No subscription.</dd></div>
+        <div><dt class="label label--quiet">Everywhere</dt><dd>iPhone, Apple Watch and home screen widgets.</dd></div>
+      </dl>
+    </div>
+
+    <div class="cluster-wrap" data-hero-cluster>
+      <div class="cluster">
+        <div class="cluster__glow" aria-hidden="true"></div>
+        <svg class="cluster__dial" viewBox="0 0 720 720" aria-hidden="true">
+          <g class="dial-ring" fill="none" stroke="currentColor">
+            <circle cx="360" cy="360" r="352" stroke-width="1" />
+            <circle cx="360" cy="360" r="340" stroke-width="7" stroke-dasharray="1 10.87" />
+            <circle cx="360" cy="360" r="337" stroke-width="13" stroke-dasharray="1.5 104.38" stroke-opacity="1.6" />
+            <circle cx="360" cy="360" r="352" stroke="#f4d580" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="150 2061" transform="rotate(-128 360 360)" />
+          </g>
+          <circle cx="360" cy="360" r="270" fill="none" stroke="currentColor" stroke-dasharray="2 7" />
+        </svg>
+        <div class="cluster__tilt">
+          <figure class="cluster__widget">
+            <img class="widget" src="img/widget-score.webp" width="320" height="320" fetchpriority="high" alt="The Sleep Score home screen widget: a moon and a score of 92, rated great." />
+          </figure>
+          <div class="phone">
+            <span class="phone__btn phone__btn--a"></span><span class="phone__btn phone__btn--b"></span><span class="phone__btn phone__btn--c"></span><span class="phone__btn phone__btn--d"></span>
+            <div class="phone__glass">
+              <img src="img/phone-tonight.webp" width="600" height="1304" fetchpriority="high" alt="The Tonight screen on iPhone: Good morning, a sleep score of 92 rated great beside a full moon, 7 hours 20 minutes asleep from 11:18 PM to 7:06 AM, and recovery and strain dials." />
+            </div>
+          </div>
+          <div class="watch">
+            <span class="watch__crown"></span><span class="watch__side"></span>
+            <div class="watch__glass">
+              <img src="img/watch-tonight.webp" width="410" height="502" alt="Sleep Stats on Apple Watch: a sleep score of 92 beside the moon, and 7 hours 20 minutes of sleep." />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTRUMENTS ============ -->
+<section class="chapter" id="instruments" aria-labelledby="instruments-title">
+  <div class="wrap">
+    <header class="chapter__head">
+      <p class="label" data-appear>I &middot; The instruments</p>
+      <h2 class="display" id="instruments-title" data-appear style="--i:1">Six instruments.<br class="br-wide" /> One quiet picture of your night.</h2>
+      <p class="lede" data-appear style="--i:2">Every reading has its own instrument, made like a piece of observatory equipment and lit by one moon. You read them at a glance, the way you read a watch face.</p>
+    </header>
+
+    <div class="inst">
+      <article class="inst-row" style="--accent: var(--green)">
+        <figure class="specimen" data-appear>
+          <img src="img/inst-score.webp" width="640" height="686" loading="lazy" decoding="async" alt="The Sleep score screen: a full moon above the score 92, rated great." />
+        </figure>
+        <div class="inst-text" data-appear style="--i:1">
+          <p class="label"><span class="no">i.</span> Sleep score</p>
+          <h3 class="title">The moon fills with your score.</h3>
+          <p class="body-copy">Each night gets a score from 0 to 100, built from how long you slept, your deep and REM sleep, how efficiently you slept, and your heart rate and breathing in the night. The moon carries it: full for a great night, a thin crescent for a poor one.</p>
+          <p class="read">Tap the score to see <b>what made it what it was</b>, factor by factor.</p>
+        </div>
+      </article>
+
+      <article class="inst-pair">
+        <header class="inst-pair__head" data-appear>
+          <p class="label">Recovery and load</p>
+          <h3 class="title">How well you restored, and how hard the day hit your heart.</h3>
+        </header>
+        <div style="--accent: var(--seafoam)">
+          <figure class="specimen" data-appear>
+            <img src="img/inst-recovery.webp" width="640" height="687" loading="lazy" decoding="async" alt="The recovery dial at 85 percent, rated optimal." />
+          </figure>
+          <div class="inst-text" data-appear style="--i:1">
+            <p class="label"><span class="no">ii.</span> Recovery</p>
+            <p class="body-copy">Last night's heart rate variability and resting heart rate, read against your own baseline. It tells you whether to push, hold or rest today.</p>
+          </div>
+        </div>
+        <div style="--accent: var(--cyan)">
+          <figure class="specimen" data-appear style="--i:1">
+            <img src="img/inst-strain.webp" width="640" height="656" loading="lazy" decoding="async" alt="The strain dial at 14.2, in the target zone and on track." />
+          </figure>
+          <div class="inst-text" data-appear style="--i:2">
+            <p class="label"><span class="no">iii.</span> Strain</p>
+            <p class="body-copy">How hard the day worked your heart, on one dial, with a target range for the day so you know when you have done enough.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="inst-row inst-row--flip" style="--accent: var(--seafoam)">
+        <figure class="specimen specimen--soft" data-appear>
+          <img src="img/inst-battery.webp" width="760" height="459" loading="lazy" decoding="async" alt="The body battery reservoir at 74 percent: good energy, moderate intensity." />
+        </figure>
+        <div class="inst-text" data-appear style="--i:1">
+          <p class="label"><span class="no">iv.</span> Body battery</p>
+          <h3 class="title">Your nervous system, as a voltmeter.</h3>
+          <p class="body-copy">A glass reservoir that drains through the day and fills again while you sleep, read from your heart rate variability. Its level comes with a plain suggestion for how hard to train.</p>
+          <p class="read">History over <b>24 hours, 7 days and 14 days</b>.</p>
+        </div>
+      </article>
+
+      <article class="inst-pair">
+        <header class="inst-pair__head" data-appear>
+          <p class="label">Habits</p>
+          <h3 class="title">What you owe, and how steady you are.</h3>
+        </header>
+        <div style="--accent: var(--moon-amber)">
+          <figure class="specimen" data-appear>
+            <img src="img/inst-debt.webp" width="640" height="682" loading="lazy" decoding="async" alt="The sleep debt balance: brass weights tip the beam to a debt of 8.0 hours, rated moderate." />
+          </figure>
+          <div class="inst-text" data-appear style="--i:1">
+            <p class="label"><span class="no">v.</span> Sleep debt</p>
+            <p class="body-copy">A balance weighs the sleep you needed against the sleep you got over the last 14 days. The beam tips as the debt grows, and levels as you pay it back.</p>
+          </div>
+        </div>
+        <div style="--accent: var(--purple)">
+          <figure class="specimen" data-appear style="--i:1">
+            <img src="img/inst-consistency.webp" width="640" height="665" loading="lazy" decoding="async" alt="The consistency dial: a 24 hour face with markers for the usual bedtime and wake time, rated excellent." />
+          </figure>
+          <div class="inst-text" data-appear style="--i:2">
+            <p class="label"><span class="no">vi.</span> Consistency</p>
+            <p class="body-copy">A 24 hour dial marks where your bedtime and wake time fall, night after night. The tighter they sit, the steadier your rhythm.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STAGES ============ -->
+<section class="chapter" id="stages" aria-labelledby="stages-title">
+  <div class="wrap">
+    <header class="chapter__head">
+      <p class="label" data-appear>II &middot; The night, plotted</p>
+      <h2 class="display" id="stages-title" data-appear style="--i:1">Polysomnography for the rest of us.</h2>
+      <p class="lede" data-appear style="--i:2">Awake, REM, core and deep, drawn in lanes the way a sleep lab reads a night. Under the chart, the time and share of each stage, and on the details screen, each share against its ideal range.</p>
+    </header>
+
+    <div class="stages__stage">
+      <figure class="stages__card" data-appear>
+        <img src="img/card-hypnogram.webp" width="1086" height="852" loading="lazy" decoding="async" alt="The sleep stages card: a hypnogram from 11:18 PM to 7:06 AM, 7 hours 20 minutes asleep, with 1 hour 12 minutes deep, 4 hours 42 minutes core, 1 hour 26 minutes REM and 28 minutes awake." />
+      </figure>
+      <div class="stages__phone" data-appear style="--i:1">
+        <div class="phone">
+          <span class="phone__btn phone__btn--a"></span><span class="phone__btn phone__btn--b"></span><span class="phone__btn phone__btn--c"></span><span class="phone__btn phone__btn--d"></span>
+          <div class="phone__glass">
+            <img src="img/phone-stages.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The Sleep details screen: the hypnogram and the stage breakdown, with REM at 18 percent, deep at 16 percent and core at 60 percent, each against its ideal range." />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="key" data-appear>
+      <li><b><span class="dot" style="background:var(--coral);color:var(--coral)"></span>Awake</b><p>Short wakings in the night. Most of them you will not remember.</p></li>
+      <li><b><span class="dot" style="background:var(--purple);color:var(--purple)"></span>REM</b><p>The dreaming stage. It grows longer toward the morning.</p></li>
+      <li><b><span class="dot" style="background:var(--cyan);color:var(--cyan)"></span>Core</b><p>Light sleep, and most of the night.</p></li>
+      <li><b><span class="dot" style="background:var(--indigo);color:var(--indigo)"></span>Deep</b><p>The most restorative stage, mostly early in the night.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BEDTIME ============ -->
+<section class="chapter" id="bedtime" aria-labelledby="bedtime-title">
+  <div class="wrap bedtime__grid">
+    <div>
+      <header class="chapter__head">
+        <p class="label" data-appear>III &middot; Tonight's target</p>
+        <h2 class="display" id="bedtime-title" data-appear style="--i:1">A bedtime that thinks for you.</h2>
+        <p class="lede" data-appear style="--i:2">Every evening Sleep Stats sets how long you should sleep tonight, then counts back from your wake time to a bedtime. No guesswork at midnight.</p>
+      </header>
+      <ol class="recipe plate" data-appear style="--i:3" aria-label="What goes into tonight's target">
+        <li><span class="op" aria-hidden="true">&#9790;</span><div><b>Your sleep goal</b><span>The sleep you need on an ordinary night.</span></div></li>
+        <li><span class="op" aria-hidden="true">+</span><div><b>Your sleep debt</b><span>Extra rest when the balance says you are behind.</span></div></li>
+        <li><span class="op" aria-hidden="true">+</span><div><b>The day you had</b><span>More rest after a day that worked you hard.</span></div></li>
+      </ol>
+    </div>
+    <div class="bedtime__phone" data-appear style="--i:2">
+      <div class="phone pool" style="--accent: var(--moon-amber)">
+        <span class="phone__btn phone__btn--a"></span><span class="phone__btn phone__btn--b"></span><span class="phone__btn phone__btn--c"></span><span class="phone__btn phone__btn--d"></span>
+        <div class="phone__glass">
+          <img src="img/phone-bedtime.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The Sleep target screen: 8 hours 35 minutes tonight with extra rest, a bedtime of 10:27 PM and a wake time of 7:02 AM on a moonlit arc, and last night at 91 percent of its goal." />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALMANAC ============ -->
+<section class="chapter" id="almanac" aria-labelledby="almanac-title">
+  <div class="wrap">
+    <header class="chapter__head">
+      <p class="label" data-appear>IV &middot; The almanac</p>
+      <h2 class="display" id="almanac-title" data-appear style="--i:1">Your nights, charted.</h2>
+      <p class="lede" data-appear style="--i:2">Every night becomes a moon on the calendar, and its phase is the score. A month of sleep reads at a glance: the bright runs, the thin weeks, the night you stayed out.</p>
+    </header>
+
+    <div class="almanac__grid">
+      <figure class="calendar" data-appear>
+        <img src="img/card-calendar.webp" width="960" height="1066" loading="lazy" decoding="async" alt="The Almanac calendar for November 2026: one moon for each night, full for great nights and a crescent for low ones, with the best nights ringed in gold." />
+      </figure>
+      <div class="almanac__side" data-appear style="--i:1">
+        <ul class="legend" aria-label="Moon phases and what they mean">
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="#e9e6da"/><circle cx="8" cy="8" r="7.4" fill="none" stroke="#f4d580" stroke-width=".9"/></svg>Elite</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="#e9e6da"/></svg>Great</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="#262b5c"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13a3.6 6.5 0 0 1 0-13z" fill="#e9e6da"/></svg>Good</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="#262b5c"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="#e9e6da"/></svg>Fair</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="#262b5c"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13a4.2 6.5 0 0 0 0-13z" fill="#e9e6da"/></svg>Low</li>
+        </ul>
+        <h3 class="title" style="margin-top:34px">Every effort, charted.</h3>
+        <p class="body-copy">Exertions gathers your workouts, active time and training load by the week, the month and three months.</p>
+        <div class="phone">
+          <span class="phone__btn phone__btn--a"></span><span class="phone__btn phone__btn--b"></span><span class="phone__btn phone__btn--c"></span><span class="phone__btn phone__btn--d"></span>
+          <div class="phone__glass">
+            <img src="img/phone-exertions.webp" width="600" height="1304" loading="lazy" decoding="async" alt="The Exertions screen: 5 hours 25 minutes active last week over 7 workouts, and the training load at a moderate 10.5 a day." />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WATCH AND WIDGETS ============ -->
+<section class="chapter everywhere" id="everywhere" aria-labelledby="everywhere-title">
+  <div class="wrap">
+    <header class="chapter__head chapter__head--center">
+      <p class="label" data-appear>V &middot; Wrist and home screen</p>
+      <h2 class="display" id="everywhere-title" data-appear style="--i:1">The night, at a glance.</h2>
+      <p class="lede" data-appear style="--i:2">The watch app shows last night's score, stages, recovery, body battery and vitals. Widgets put the moon, the dials and the reservoir on your home screen.</p>
+    </header>
+
+    <div class="everywhere__stage">
+      <div class="everywhere__watches" data-appear>
+        <figure>
+          <div class="watch">
+            <span class="watch__crown"></span><span class="watch__side"></span>
+            <div class="watch__glass"><img src="img/watch-recovery.webp" width="410" height="502" loading="lazy" decoding="async" alt="Recovery on Apple Watch: a dial at 85 percent, optimal." /></div>
+          </div>
+          <figcaption>Recovery</figcaption>
+        </figure>
+        <figure>
+          <div class="watch">
+            <span class="watch__crown"></span><span class="watch__side"></span>
+            <div class="watch__glass"><img src="img/watch-battery.webp" width="410" height="502" loading="lazy" decoding="async" alt="Body battery on Apple Watch: the reservoir at 74 percent, good energy." /></div>
+          </div>
+          <figcaption>Body battery</figcaption>
+        </figure>
+      </div>
+      <div class="everywhere__widgets" data-appear style="--i:1">
+        <figure><img class="widget" src="img/widget-recovery.webp" width="320" height="320" loading="lazy" decoding="async" alt="The Recovery widget: a dial at 85 percent, optimal." /><figcaption>Recovery</figcaption></figure>
+        <figure><img class="widget" src="img/widget-energy.webp" width="320" height="320" loading="lazy" decoding="async" alt="The Energy widget: the body battery reservoir at 74 percent, good." /><figcaption>Energy level</figcaption></figure>
+        <figure class="wide"><img class="widget widget--wide" src="img/widget-quickstats.webp" width="640" height="299" loading="lazy" decoding="async" alt="The Quick stats widget: last night's moon and score of 92, 7 hours 20 minutes of sleep, recovery at 85 percent." /><figcaption>Quick stats</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIVACY ============ -->
+<section class="chapter" id="privacy" aria-labelledby="privacy-title">
+  <div class="wrap">
+    <div class="privacy__plate raised" data-appear>
+      <svg class="seal" viewBox="0 0 240 240" role="img" aria-label="Seal: on device, no account, no server, no tracking">
+        <defs>
+          <path id="seal-path" d="M120 120m-93 0a93 93 0 1 1 186 0a93 93 0 1 1-186 0" />
+          <radialGradient id="seal-moon" cx="35%" cy="30%" r="75%">
+            <stop offset="0" stop-color="#fffceb" />
+            <stop offset=".6" stop-color="#efe6c4" />
+            <stop offset="1" stop-color="#b9ad87" />
+          </radialGradient>
+          <mask id="seal-crescent"><rect width="240" height="240" fill="#fff" /><circle cx="134" cy="110" r="30" fill="#000" /></mask>
+          <radialGradient id="seal-glow"><stop offset="0" stop-color="#fffacc" stop-opacity=".22" /><stop offset="1" stop-color="#fffacc" stop-opacity="0" /></radialGradient>
+        </defs>
+        <circle cx="120" cy="120" r="118" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width=".8" />
+        <circle cx="120" cy="120" r="111" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="5" stroke-dasharray=".8 5.01" />
+        <circle cx="120" cy="120" r="76" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width=".8" />
+        <circle cx="120" cy="120" r="70" fill="none" stroke="#b8b8ca" stroke-opacity=".18" stroke-dasharray="1.5 4" />
+        <text><textPath href="#seal-path" textLength="575" lengthAdjust="spacing">ON DEVICE &#183; NO ACCOUNT &#183; NO SERVER &#183; NO TRACKING &#183;</textPath></text>
+        <circle cx="120" cy="120" r="52" fill="url(#seal-glow)" />
+        <circle cx="120" cy="120" r="30" fill="url(#seal-moon)" mask="url(#seal-crescent)" />
+      </svg>
+      <div>
+        <p class="label">VI &middot; Where your data sleeps</p>
+        <h2 class="display" id="privacy-title">Your health data never leaves your phone.</h2>
+        <p class="lede">Sleep Stats reads Apple Health on your iPhone and does all of its math there. There is no account to make, no server that holds your nights, and no third-party analytics or advertising code in the app. We sell an app, not your nights.</p>
+        <ul class="promises">
+          <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Reads Apple Health on the device. Nothing is uploaded.</li>
+          <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>No sign-in, no email address, no profile.</li>
+          <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>No tracking across apps and websites.</li>
+        </ul>
+        <p class="privacy__more"><a class="btn-quiet" href="privacy.html">Read the privacy policy
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section class="finale" id="download" aria-labelledby="download-title">
+  <div class="wrap">
+    <div class="finale__moon" data-appear>
+      <img src="img/moon.webp" width="560" height="560" loading="lazy" decoding="async" alt="" />
+    </div>
+    <h2 class="display" id="download-title" data-appear style="--i:1">Sleep better tonight.</h2>
+    <p class="lede" data-appear style="--i:2">Free to download, with 3 days of full access. After that, pay once and it is yours. Nothing renews.</p>
+    <div class="finale__cta" data-appear style="--i:3">
+      <a class="btn-gold" href="https://apps.apple.com/app/id6745151137">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+        <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+      </a>
+    </div>
+    <p class="finale__fine" data-appear style="--i:4">Needs an iPhone with iOS 17 or later and an Apple Watch with watchOS 10 or later.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Sleep Stats, back to top"><img src="img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="#instruments">Instruments</a>
+        <a href="#stages">Stages</a>
+        <a href="#bedtime">Smart bedtime</a>
+        <a href="#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

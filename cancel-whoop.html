@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>Cancel your WHOOP - you already own the hardware &middot; Sleep Stats</title>
+<meta name="description" content="You've been renting your own data. See how much a WHOOP membership has cost you - and what the Apple Watch on your wrist already does. Pay once, no subscription." />
+<link rel="canonical" href="https://sleepstats.app/cancel-whoop.html" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/cancel-whoop.html" />
+<meta property="og:title" content="You've been renting your own data." />
+<meta property="og:description" content="See what a WHOOP membership has cost you since you bought your Apple Watch. The watch already does it - pay once, no subscription." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="You've been renting your own data." />
+<meta name="twitter:description" content="See what a WHOOP membership has cost you since you bought your Apple Watch. The watch already does it - pay once, no subscription." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+<link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="index.html" aria-label="Sleep Stats home">
+    <img src="img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+</header>
+
+<main id="main" class="page cw">
+  <div class="wrap cw__wrap">
+    <header class="page-head">
+      <p class="label">Cancel your WHOOP</p>
+      <h1 class="display">You've been renting your own data.</h1>
+      <p class="lede">WHOOP and Oura sell you hardware, then charge you every year to read it. The Apple Watch already on your wrist records the same signals: HRV, resting heart rate, sleep stages, strain. Do the math on what the rental has actually cost you.</p>
+    </header>
+
+    <section class="cw-calc raised" aria-labelledby="cw-q">
+      <h2 class="cw-q display" id="cw-q">How long have you owned your Apple Watch?</h2>
+      <p class="label label--quiet cw-qsub">Drag to see the receipt</p>
+
+      <div class="cw-readout"><b class="numeral" id="years">2.0</b><span>years</span></div>
+      <div class="cw-track well">
+        <input id="slider" class="cw-slider" type="range" min="0.5" max="6" step="0.5" value="2" aria-label="Years you have owned your Apple Watch" aria-valuetext="2 years" />
+      </div>
+      <div class="cw-scale" aria-hidden="true"><span>6 months</span><span>6 years</span></div>
+
+      <div class="cw-counter" aria-live="polite">
+        <div class="cw-num numeral" id="counter">$398</div>
+        <p class="cw-cap">is what a WHOOP membership would have cost you in that time.</p>
+      </div>
+
+      <p class="cw-punch">That is your <b>$399 Apple Watch paid for <span id="ratio">1.0</span>&times; over</b>, in rental fees alone.</p>
+      <p class="cw-keep">Sleep Stats over the same span: <b>one payment</b>. Their line goes up every year; ours stops.</p>
+
+      <div class="cw-table">
+        <div class="cw-row plate"><span class="who">WHOOP</span><span class="what">$199/yr <b>+ you buy the band</b></span></div>
+        <div class="cw-row plate"><span class="who">Oura</span><span class="what">$300 ring <b>+ $72/yr</b></span></div>
+        <div class="cw-row cw-row--ours raised"><span class="who">Sleep Stats</span><span class="what"><b>Pay once</b> &middot; no hardware &middot; no renewal</span></div>
+      </div>
+
+      <div class="cw-cta">
+        <a class="btn-gold" href="https://apps.apple.com/app/id6745151137">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+          <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+        </a>
+        <p class="cw-fine">3 days of full access free &middot; pay once if you love it &middot; no card up front</p>
+        <p class="cw-share">Know someone renting their data? <button id="share" type="button">Send them the receipt</button></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Sleep Stats home"><img src="img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>The recovery coach for the Apple Watch you already own.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="index.html#instruments">Instruments</a>
+        <a href="index.html#stages">Stages</a>
+        <a href="index.html#bedtime">Smart bedtime</a>
+        <a href="index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Prices indicative &middot; WHOOP $199/yr, Oura $300 + $72/yr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+<script>
+  (function () {
+    // Rental arithmetic only. The page names no Sleep Stats price (a price test is running).
+    var WATCH = 399, WHOOP_YR = 199;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var slider = document.getElementById('slider');
+    var elYears = document.getElementById('years'), elCount = document.getElementById('counter');
+    var elRatio = document.getElementById('ratio');
+    var shown = 0, target = 0, raf = null;
+    function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+    function tick() {
+      var d = target - shown;
+      if (reduce || Math.abs(d) < 1) { shown = target; elCount.textContent = money(shown); raf = null; return; }
+      shown += d * 0.18; elCount.textContent = money(shown); raf = requestAnimationFrame(tick);
+    }
+    function update() {
+      var y = parseFloat(slider.value);
+      var whoop = y * WHOOP_YR; // theirs keeps growing; ours is one payment
+      elYears.textContent = y.toFixed(1);
+      elRatio.textContent = (whoop / WATCH).toFixed(1);
+      slider.setAttribute('aria-valuetext', (y === 1 ? '1 year' : y + ' years'));
+      slider.style.setProperty('--fill', ((y - 0.5) / 5.5 * 100) + '%');
+      target = whoop;
+      if (!raf) raf = requestAnimationFrame(tick);
+    }
+    slider.addEventListener('input', update);
+    update();
+
+    document.getElementById('share').addEventListener('click', function () {
+      var data = { title: 'You have been renting your own data.', text: 'The Apple Watch you already own does what WHOOP charges $199/yr for. Sleep Stats: pay once, no subscription.', url: location.href };
+      var btn = this;
+      if (navigator.share) { navigator.share(data).catch(function () {}); }
+      else if (navigator.clipboard) { navigator.clipboard.writeText(data.url).then(function () { btn.textContent = 'Link copied'; }); }
+    });
+  })();
+</script>
+</body>
+</html>
