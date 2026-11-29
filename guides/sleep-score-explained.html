@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>What is a good sleep score? - Sleep Stats</title>
+<meta name="description" content="What sleep scores measure, how Apple&#x27;s own score is built, why apps give different numbers for the same night, and how to read your own score without worry." />
+<link rel="canonical" href="https://sleepstats.app/guides/sleep-score-explained" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/guides/sleep-score-explained" />
+<meta property="og:title" content="What is a good sleep score? - Sleep Stats" />
+<meta property="og:description" content="What sleep scores measure, how Apple&#x27;s own score is built, why apps give different numbers for the same night, and how to read your own score without worry." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What is a good sleep score? - Sleep Stats" />
+<meta name="twitter:description" content="What sleep scores measure, how Apple&#x27;s own score is built, why apps give different numbers for the same night, and how to read your own score without worry." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What is a good sleep score?",
+      "description": "What sleep scores measure, how Apple's own score is built, why apps give different numbers for the same night, and how to read your own score without worry.",
+      "url": "https://sleepstats.app/guides/sleep-score-explained",
+      "mainEntityOfPage": "https://sleepstats.app/guides/sleep-score-explained",
+      "image": "https://sleepstats.app/img/og.jpg",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "citation": [
+        "https://support.apple.com/guide/watch/apded441a669/watchos",
+        "https://www.thensf.org/wp-content/uploads/2024/04/NSF-2024-SleepQuality.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/28346153/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/",
+        "https://pubmed.ncbi.nlm.nih.gov/2748771/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940440/",
+        "https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sleepstats.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What is a good sleep score?",
+          "item": "https://sleepstats.app/guides/sleep-score-explained"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/" aria-current="page">Guides</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All guides</a>
+      <p class="label">Sleep score</p>
+      <h1 class="display">What is a good sleep score?</h1>
+      <p class="lede">What sleep scores measure, how Apple&#x27;s own score is built, why apps give different numbers for the same night, and how to read your own score without worry.</p>
+      <div class="meta">
+        <span>Published &middot; November 29, 2026</span>
+        <a href="#sources">7 sources</a>
+      </div>
+    </header>
+
+    <div class="doc guide">
+      <nav class="toc plate" aria-label="Contents">
+        <p class="label label--quiet">On this page</p>
+        <ol>
+          <li><a href="#what-a-sleep-score-tries-to-capture"><span class="no">01</span> What a sleep score tries to capture</a></li>
+          <li><a href="#what-apples-own-score-uses"><span class="no">02</span> What Apple&#x27;s own score uses</a></li>
+          <li><a href="#why-apps-give-different-numbers"><span class="no">03</span> Why apps give different numbers</a></li>
+          <li><a href="#is-any-sleep-score-medically-validated"><span class="no">04</span> Is any sleep score medically validated?</a></li>
+          <li><a href="#how-to-read-your-own-score"><span class="no">05</span> How to read your own score</a></li>
+          <li><a href="#what-this-means-for-you"><span class="no">06</span> What this means for you</a></li>
+          <li><a href="#sources"><span class="no">07</span> Sources</a></li>
+        </ol>
+      </nav>
+      <div class="guide__main">
+        <article class="prose plate">
+<p>A sleep score is one number, usually from 0 to 100, that an app builds from several measures of your night.
+There is no shared standard: each app chooses its own parts and weights, so a "good" score only means good on that app's scale.
+On Apple Watch, 81 or more is rated "High", but the most useful comparison is your score against your own usual range.</p>
+<h2 id="what-a-sleep-score-tries-to-capture">What a sleep score tries to capture</h2>
+<p>Sleep experts do not rate a night with one number.
+They look at a few separate things, and most sleep scores borrow from them.</p>
+<ul>
+<li><strong>Duration.</strong> The American Academy of Sleep Medicine and the Sleep Research Society advise adults to sleep 7 or more hours a night on a regular basis.</li>
+<li><strong>Continuity.</strong> How quickly you fall asleep, how often you wake, and how long you stay awake.
+  A National Sleep Foundation panel agreed that these are fair signs of good sleep quality at every age.</li>
+<li><strong>Timing.</strong> Whether you sleep at similar times from day to day.
+  See <a href="sleep-consistency.html">Does a regular bedtime matter more than sleep length?</a>.</li>
+<li><strong>Sleep stages.</strong> The same panel found less or no agreement that the amount of deep or REM sleep is a sign of good sleep quality.</li>
+</ul>
+<p>The National Sleep Foundation turns the continuity part into a simple checklist.
+If you can answer "yes" to most of these, your sleep quality is likely good:</p>
+<ul>
+<li>You fell asleep in 30 minutes or less.</li>
+<li>You woke up once or not at all (older adults: twice or less).</li>
+<li>You were awake for 20 minutes or less in total after falling asleep (older adults: 30 minutes or less).</li>
+<li>You were asleep for most of your time in bed, for example 7 of 8 hours.</li>
+</ul>
+<h2 id="what-apples-own-score-uses">What Apple's own score uses</h2>
+<p>Apple Watch gives a sleep score from 0 to 100 after you wake up.
+Apple's user guide lists three parts:</p>
+<div class="prose__table"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duration</td>
+<td>50</td>
+</tr>
+<tr>
+<td>Bedtime</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Interruptions</td>
+<td>20</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Duration</strong> looks at how long you slept.</li>
+<li><strong>Bedtime</strong> looks at when you fell asleep, against the last 13 nights.</li>
+<li><strong>Interruptions</strong> looks at how often you woke and how long you stayed awake.</li>
+</ul>
+<p>Apple rates the total as Very Low (0 to 40), Low (41 to 60), OK (61 to 80), High (81 to 95) or Very High (96 and above).</p>
+<p>Note what is not in the list: sleep stages, heart rate and breathing.
+Apple's score rests on the parts a watch measures most reliably, which are how long you slept and when.
+Apple's guide does not give the exact formula behind each part, for example how many hours earn the full 50 points.</p>
+<h2 id="why-apps-give-different-numbers">Why apps give different numbers</h2>
+<p>The same night can score high in one app and only fair in another.
+That does not mean one of them is broken.</p>
+<ul>
+<li><strong>Different parts.</strong> Some scores add deep and REM sleep, heart rate, breathing or HRV.
+  Others, like Apple's, leave them out.</li>
+<li><strong>Different weights.</strong> One app may give half the points to duration, another a third.</li>
+<li><strong>Different targets.</strong> "Enough sleep" may be a fixed 8 hours in one app and your own recent average in another.</li>
+<li><strong>Different inputs.</strong> Sleep stages from a wrist are estimates.
+  In Apple's own test of its 2025 method, the watch labelled 68% of true deep sleep as Deep and 32% as Core.
+  A score that gives many points for deep sleep carries that error with it.</li>
+</ul>
+<p>So you cannot compare a score from one app with a score from another, and you cannot compare your score with a friend's on a different app.
+For how well the watch measures each part, read <a href="apple-watch-sleep-tracking-accuracy.html">How accurate is Apple Watch sleep tracking?</a>.</p>
+<h2 id="is-any-sleep-score-medically-validated">Is any sleep score medically validated?</h2>
+<p>Sleep research does have validated scores, but they are questionnaires, not nightly app numbers.
+The best known is the Pittsburgh Sleep Quality Index from 1989: 19 questions about the past month, combined into seven parts and one total.
+In its first study, a total above 5 separated "good" from "poor" sleepers with a sensitivity of 89.6% and a specificity of 86.5%.</p>
+<p>Nightly scores from watches and apps have not been tested in this way.
+The American Academy of Sleep Medicine says that consumer sleep technology cannot be used to diagnose or treat sleep disorders at this time, but that it can help the conversation between a patient and a clinician.
+Treat any app's score, including the one described below, as a summary of your night, not as a health test.</p>
+<h2 id="how-to-read-your-own-score">How to read your own score</h2>
+<ol>
+<li><strong>Look at the parts, not only the total.</strong> The same total from a short night and from a broken night calls for different changes.</li>
+<li><strong>Compare with your own usual.</strong> Your average over the last week or two is a better reference than any fixed number.</li>
+<li><strong>Ignore single nights.</strong> One low score after a late dinner or a noisy street is normal.
+   A run of low scores is worth a look.</li>
+<li><strong>Check how you feel.</strong> If you feel rested and your score is "OK", the feeling counts more than the number.
+   If you feel unrested for weeks, whatever the score, talk to a doctor.</li>
+</ol>
+<h2 id="what-this-means-for-you">What this means for you</h2>
+<ul>
+<li>A good score is one that is good for you: steady or rising against your own past weeks.</li>
+<li>Duration and regular timing are the parts with the strongest evidence and the most reliable measurement.</li>
+<li>Scores that include sleep stages add detail, but also add the watch's stage errors.</li>
+<li>Do not chase a perfect number.
+  Use the score to spot patterns, such as late nights or short sleep before early starts.</li>
+</ul>
+<p>Sleep Stats gives a sleep score from 0 to 100 built from duration, restorative sleep (time in deep and REM), efficiency, and your heart rate and breathing in the night, and its Sleep score screen shows how each part did.
+Because it uses sleep stages, it carries the stage limits above, so read it as an estimate and follow the trend.</p>
+<p>For the stage parts, see <a href="how-much-deep-sleep.html">How much deep sleep do you need?</a> and <a href="how-much-rem-sleep.html">How much REM sleep do you need?</a>.
+For short nights, see <a href="sleep-debt.html">Sleep debt: what it is and how to pay it back</a>, and for why numbers differ between apps, the <a href="../faq.html">FAQ</a>.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://support.apple.com/guide/watch/apded441a669/watchos" rel="noopener">Apple. View your sleep score on Apple Watch. Apple Watch User Guide.</a></li>
+            <li><a href="https://www.thensf.org/wp-content/uploads/2024/04/NSF-2024-SleepQuality.pdf" rel="noopener">National Sleep Foundation (2024). Sleep quality at-a-glance.</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/28346153/" rel="noopener">Ohayon, M., et al. (2017). National Sleep Foundation&#x27;s sleep quality recommendations - first report. Sleep Health, 3(1), 6-19.</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/" rel="noopener">Watson, N. F., et al. (2015). Recommended amount of sleep for a healthy adult - a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep, 38(6), 843-844.</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/2748771/" rel="noopener">Buysse, D. J., Reynolds, C. F., Monk, T. H., Berman, S. R., Kupfer, D. J. (1989). The Pittsburgh Sleep Quality Index - a new instrument for psychiatric practice and research. Psychiatry Research, 28(2), 193-213.</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5940440/" rel="noopener">Khosla, S., et al. (2018). Consumer sleep technology - an American Academy of Sleep Medicine position statement. Journal of Clinical Sleep Medicine, 14(5), 877-880.</a></li>
+            <li><a href="https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf" rel="noopener">Apple (2025). Estimating sleep stages from Apple Watch (updated October 2025).</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/" aria-current="page">Guides</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>

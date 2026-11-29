@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>How to get a recovery score on Apple Watch - Sleep Stats</title>
+<meta name="description" content="What a recovery or readiness score is, what goes into one, what Apple Watch offers by itself, and what research says about training by HRV, limits included." />
+<link rel="canonical" href="https://sleepstats.app/guides/recovery-score-apple-watch" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/guides/recovery-score-apple-watch" />
+<meta property="og:title" content="How to get a recovery score on Apple Watch - Sleep Stats" />
+<meta property="og:description" content="What a recovery or readiness score is, what goes into one, what Apple Watch offers by itself, and what research says about training by HRV, limits included." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How to get a recovery score on Apple Watch - Sleep Stats" />
+<meta name="twitter:description" content="What a recovery or readiness score is, what goes into one, what Apple Watch offers by itself, and what research says about training by HRV, limits included." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to get a recovery score on Apple Watch",
+      "description": "What a recovery or readiness score is, what goes into one, what Apple Watch offers by itself, and what research says about training by HRV, limits included.",
+      "url": "https://sleepstats.app/guides/recovery-score-apple-watch",
+      "mainEntityOfPage": "https://sleepstats.app/guides/recovery-score-apple-watch",
+      "image": "https://sleepstats.app/img/og.jpg",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "citation": [
+        "https://support.apple.com/en-us/128112",
+        "https://support.apple.com/guide/watch/flx4gnzby346/watchos",
+        "https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/",
+        "https://support.apple.com/en-us/120142",
+        "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+        "https://pubmed.ncbi.nlm.nih.gov/34489178/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8507742/",
+        "https://doi.org/10.3390/s24196220"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sleepstats.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to get a recovery score on Apple Watch",
+          "item": "https://sleepstats.app/guides/recovery-score-apple-watch"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/" aria-current="page">Guides</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All guides</a>
+      <p class="label">Recovery</p>
+      <h1 class="display">How to get a recovery score on Apple Watch</h1>
+      <p class="lede">What a recovery or readiness score is, what goes into one, what Apple Watch offers by itself, and what research says about training by HRV, limits included.</p>
+      <div class="meta">
+        <span>Published &middot; November 29, 2026</span>
+        <a href="#sources">8 sources</a>
+      </div>
+    </header>
+
+    <div class="doc guide">
+      <nav class="toc plate" aria-label="Contents">
+        <p class="label label--quiet">On this page</p>
+        <ol>
+          <li><a href="#what-a-recovery-score-is"><span class="no">01</span> What a recovery score is</a></li>
+          <li><a href="#what-goes-into-one"><span class="no">02</span> What goes into one</a></li>
+          <li><a href="#what-apple-watch-offers-by-itself"><span class="no">03</span> What Apple Watch offers by itself</a></li>
+          <li><a href="#what-the-evidence-says-about-training-by-hrv"><span class="no">04</span> What the evidence says about training by HRV</a></li>
+          <li><a href="#the-limits"><span class="no">05</span> The limits</a></li>
+          <li><a href="#what-this-means-for-you"><span class="no">06</span> What this means for you</a></li>
+          <li><a href="#sources"><span class="no">07</span> Sources</a></li>
+        </ol>
+      </nav>
+      <div class="guide__main">
+        <article class="prose plate">
+<p>A recovery score, also called a readiness score, compares last night's heart rate variability (HRV) and heart rate, and often your sleep and recent training, with your own usual range.
+On Apple Watch Series 12 and Ultra 4, Apple's Readiness app gives one score from 0 to 10; on other models the watch records the inputs but gives no single score, so you need an app that builds one from Apple Health.
+Research shows that training by HRV helps only a little at most, so treat any score as a prompt, not an order.</p>
+<h2 id="what-a-recovery-score-is">What a recovery score is</h2>
+<p>The idea is simple.
+Your nervous system shifts between "rest and digest" and "fight or flight", and HRV and heart rate move with it.
+Stress, alcohol, illness and some medicines can all move overnight HRV and heart rate away from your usual range.
+A recovery score turns those changes into one number for the morning.</p>
+<p>The key word is "usual".
+HRV and heart rate differ hugely between healthy people, so a recovery score does not compare you with a table.
+It compares last night with your own recent nights.
+For the numbers behind this, see <a href="hrv-by-age.html">What is a good HRV for your age?</a> and <a href="good-sleeping-heart-rate.html">What is a good sleeping heart rate?</a>.</p>
+<h2 id="what-goes-into-one">What goes into one</h2>
+<p>Most recovery scores use some mix of these:</p>
+<ul>
+<li><strong>Overnight HRV.</strong> On Apple Watch, Apple Health stores HRV as SDNN: the standard deviation of the time between normal heartbeats, in milliseconds.
+  The watch records these samples on its own.</li>
+<li><strong>Overnight or resting heart rate.</strong></li>
+<li><strong>Sleep.</strong> How long you slept, and sometimes a sleep score.
+  See <a href="sleep-score-explained.html">What is a good sleep score?</a>.</li>
+<li><strong>Other vitals.</strong> Breathing rate, wrist temperature and blood oxygen, which Apple's Vitals app also tracks.
+  See <a href="respiratory-rate-during-sleep.html">What is a normal breathing rate during sleep?</a>.</li>
+<li><strong>Recent training.</strong> Some scores lower the number after hard days.</li>
+<li><strong>A personal baseline.</strong> The range each input is compared with, built from your past nights.</li>
+</ul>
+<p>There is no standard formula.
+Each maker picks its own inputs and weights, so scores from different sources do not match.</p>
+<h2 id="what-apple-watch-offers-by-itself">What Apple Watch offers by itself</h2>
+<p><strong>On Apple Watch Series 12 and Ultra 4</strong> (watchOS 27), the Readiness app gives a score each day:</p>
+<div class="prose__table"><table>
+<thead>
+<tr>
+<th>Score</th>
+<th>Apple's label</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 to 10</td>
+<td>Go For It</td>
+</tr>
+<tr>
+<td>5 to 7</td>
+<td>Ready</td>
+</tr>
+<tr>
+<td>2 to 4</td>
+<td>Pace Yourself</td>
+</tr>
+<tr>
+<td>0 to 1</td>
+<td>Recover</td>
+</tr>
+</tbody>
+</table></div>
+<p>Apple lists three groups of inputs:</p>
+<ul>
+<li><strong>Activity:</strong> recent active calories, workout effort ratings and Training Load.</li>
+<li><strong>Vitals:</strong> overnight heart rate, breathing rate, wrist temperature, HRV and blood oxygen, plus daytime heart rate.</li>
+<li><strong>Sleep:</strong> your recent sleep score.</li>
+</ul>
+<p>The vitals are compared with your recent baseline, which needs you to sleep with the watch on at least 7 of the past 49 nights.
+The score can change during the day after workouts or naps.
+Apple calls Readiness a general wellness feature, says it does not account for all health factors such as existing conditions or medications, and says it should not be the only thing you rely on to decide whether it is safe to exercise.</p>
+<p><strong>On other Apple Watch models</strong>, there is no Readiness app.
+The Vitals app shows overnight heart rate, breathing rate, blood oxygen, wrist temperature and sleep duration against your typical range, which takes 7 nights of sleep with the watch to set.
+If several of these are outside your range, it sends a notification the next morning.
+The watch still records HRV in Apple Health, but it does not combine everything into one score.</p>
+<h2 id="what-the-evidence-says-about-training-by-hrv">What the evidence says about training by HRV</h2>
+<p>Recovery scores grew out of sports research, where athletes adjust hard sessions to their morning HRV.
+Two reviews from 2021 sum up the evidence:</p>
+<ul>
+<li>A review of 8 studies with 198 people found that HRV-guided endurance training improved some measures of fitness below maximum effort more than a fixed plan.
+  Its effects on race performance and on maximal aerobic fitness (VO2peak) were small and not statistically clear.
+  HRV-guided plans usually had fewer hard sessions, and they had fewer people who did not improve.</li>
+<li>A second review of 8 studies with 199 people found a clearer gain in HRV itself, but only small, uncertain gains in aerobic fitness and endurance performance.
+  Its authors concluded that if HRV-guided training is better for fitness, it is better only by a small margin.</li>
+</ul>
+<p>The studies were short, from 2 to 8 weeks.
+In 7 of the 8 studies in the second review, people measured HRV in the morning after waking, in readings of 1 to 5 minutes, and most used a different HRV measure (RMSSD) from the one Apple Health stores.
+So the evidence for a watch-based daily score is indirect.</p>
+<h2 id="the-limits">The limits</h2>
+<ul>
+<li><strong>HRV from the wrist is rough.</strong> In a 2024 study of 39 adults, Apple Watch Series 9 and Ultra 2 read HRV 8.31 ms lower than a chest strap on average, with an average error of 20.46 ms per reading.
+  Resting heart rate was much closer: an average difference of 0.08 bpm and an average error of 3.73 bpm.</li>
+<li><strong>A score does not know your life.</strong> It cannot see a cold coming, a stressful week or a new medicine, except through their effect on your numbers.</li>
+<li><strong>High is not a green light.</strong> A good score does not mean that a hard workout is safe, and a low score does not mean you must stay in bed.</li>
+<li><strong>No score is a medical test.</strong> Apple says Vitals measurements are not intended for medical use.</li>
+</ul>
+<h2 id="what-this-means-for-you">What this means for you</h2>
+<ul>
+<li>If you have a Series 12 or Ultra 4, the Readiness app is the simplest way to get a score.</li>
+<li>On other models, use an app that reads HRV and heart rate from Apple Health and compares them with your own baseline.</li>
+<li>Give any score a few weeks to learn your normal before you trust it.</li>
+<li>Use it as one input next to how you feel, how you slept and what your plan says.</li>
+<li>If your numbers stay off your usual range for days, or you feel unwell, rest and, if it goes on, talk to a doctor.</li>
+</ul>
+<p>Sleep Stats has a recovery reading that compares last night's HRV and resting heart rate with your own baseline, from the data your Apple Watch saves in Apple Health.
+It sits next to strain, which estimates how hard your day was on your heart, and body battery, which is read from your HRV.</p>
+<p>For how lost sleep affects recovery, see <a href="sleep-debt.html">Sleep debt: what it is and how to pay it back</a>.
+More about the app is in the <a href="../faq.html">FAQ</a>.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://support.apple.com/en-us/128112" rel="noopener">Apple. Understand your readiness score on Apple Watch. Apple Support.</a></li>
+            <li><a href="https://support.apple.com/guide/watch/flx4gnzby346/watchos" rel="noopener">Apple. Use the Readiness app on Apple Watch. Apple Watch User Guide.</a></li>
+            <li><a href="https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/" rel="noopener">Apple (2026). Apple advances health and fitness capabilities using Apple Intelligence and the most accurate heart rate sensing in a wearable. Apple Newsroom, 9 September 2026.</a></li>
+            <li><a href="https://support.apple.com/en-us/120142" rel="noopener">Apple. Track your overnight and daytime vitals with Apple Watch. Apple Support.</a></li>
+            <li><a href="https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn" rel="noopener">Apple. heartRateVariabilitySDNN. HealthKit documentation.</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/34489178/" rel="noopener">Düking, P., et al. (2021). Monitoring and adapting endurance training on the basis of heart rate variability monitored by wearable technologies - a systematic review with meta-analysis. Journal of Science and Medicine in Sport, 24(11), 1180-1192.</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8507742/" rel="noopener">Manresa-Rocamora, A., Sarabia, J. M., Javaloyes, A., Flatt, A. A., Moya-Ramón, M. (2021). Heart rate variability-guided training for enhancing cardiac-vagal modulation, aerobic fitness, and endurance performance - a methodological systematic review with meta-analysis. International Journal of Environmental Research and Public Health, 18(19), 10299.</a></li>
+            <li><a href="https://doi.org/10.3390/s24196220" rel="noopener">O&#x27;Grady, B., Lambe, R., Baldwin, M., Acheson, T., Doherty, C. (2024). The validity of Apple Watch Series 9 and Ultra 2 for serial measurements of heart rate variability and resting heart rate. Sensors, 24(19), 6220.</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/" aria-current="page">Guides</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>

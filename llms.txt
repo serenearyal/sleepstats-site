@@ -22,8 +22,13 @@ Facts:
 
 ## Guides
 
+- [What is a good sleep score?](https://sleepstats.app/guides/sleep-score-explained): What sleep scores measure, how Apple's own score is built, why apps give different numbers for the same night, and how to read your own score without worry.
 - [Sleep debt: what it is and how to pay it back](https://sleepstats.app/guides/sleep-debt): What lab studies show about lost sleep and recovery sleep, how to count your own sleep debt, and a realistic plan to pay it back over days, not one lie-in.
+- [Does a regular bedtime matter more than sleep length?](https://sleepstats.app/guides/sleep-consistency): What a UK Biobank study of 61,000 adults found about regular sleep times, sleep length and risk of death, what it cannot prove, and how to keep steady times.
+- [What is a normal breathing rate during sleep?](https://sleepstats.app/guides/respiratory-rate-during-sleep): Typical breathing rates during sleep from 10,000 adults, how breathing changes across sleep stages, what can raise it, and what a watch can and cannot tell you.
+- [How to get a recovery score on Apple Watch](https://sleepstats.app/guides/recovery-score-apple-watch): What a recovery or readiness score is, what goes into one, what Apple Watch offers by itself, and what research says about training by HRV, limits included.
 - [What is a good HRV for your age?](https://sleepstats.app/guides/hrv-by-age): Typical HRV by age from published data, why Apple Watch numbers (SDNN) differ from other devices (RMSSD), and why your own trend matters more than a table.
+- [How much REM sleep do you need?](https://sleepstats.app/guides/how-much-rem-sleep): What REM sleep is, how much of the night healthy adults spend in it, what lowers it, and how well an Apple Watch detects it. With a source for every number.
 - [How much deep sleep do you need?](https://sleepstats.app/guides/how-much-deep-sleep): What deep sleep is, how much healthy adults get at each age, what lowers it, and what an Apple Watch can and cannot tell you about it. With sources.
 - [What is a good sleeping heart rate?](https://sleepstats.app/guides/good-sleeping-heart-rate): Typical sleeping heart rates from data on 92,457 adults, why people differ so much, the dip during sleep, and what can raise your heart rate for a night.
 - [How accurate is Apple Watch sleep tracking?](https://sleepstats.app/guides/apple-watch-sleep-tracking-accuracy): What lab studies against polysomnography show about Apple Watch sleep tracking: strong on sleep time, weaker on quiet wake and deep sleep, and how to read it.
