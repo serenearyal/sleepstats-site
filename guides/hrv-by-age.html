@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>What is a good HRV for your age? - Sleep Stats</title>
+<meta name="description" content="Typical HRV by age from published data, why Apple Watch numbers (SDNN) differ from other devices (RMSSD), and why your own trend matters more than a table." />
+<link rel="canonical" href="https://sleepstats.app/guides/hrv-by-age" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/guides/hrv-by-age" />
+<meta property="og:title" content="What is a good HRV for your age? - Sleep Stats" />
+<meta property="og:description" content="Typical HRV by age from published data, why Apple Watch numbers (SDNN) differ from other devices (RMSSD), and why your own trend matters more than a table." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What is a good HRV for your age? - Sleep Stats" />
+<meta name="twitter:description" content="Typical HRV by age from published data, why Apple Watch numbers (SDNN) differ from other devices (RMSSD), and why your own trend matters more than a table." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What is a good HRV for your age?",
+      "description": "Typical HRV by age from published data, why Apple Watch numbers (SDNN) differ from other devices (RMSSD), and why your own trend matters more than a table.",
+      "url": "https://sleepstats.app/guides/hrv-by-age",
+      "mainEntityOfPage": "https://sleepstats.app/guides/hrv-by-age",
+      "image": "https://sleepstats.app/img/og.jpg",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "citation": [
+        "https://doi.org/10.1371/journal.pone.0118308",
+        "https://doi.org/10.3389/fpubh.2017.00258",
+        "https://pubmed.ncbi.nlm.nih.gov/9502641/",
+        "https://doi.org/10.3390/s24196220",
+        "https://doi.org/10.1038/s41370-026-00970-8",
+        "https://doi.org/10.2196/mental.9519",
+        "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+        "https://support.apple.com/guide/watch/vitals-apd15aa7ed96/watchos",
+        "https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sleepstats.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What is a good HRV for your age?",
+          "item": "https://sleepstats.app/guides/hrv-by-age"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/" aria-current="page">Guides</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All guides</a>
+      <p class="label">Heart rate variability</p>
+      <h1 class="display">What is a good HRV for your age?</h1>
+      <p class="lede">Typical HRV by age from published data, why Apple Watch numbers (SDNN) differ from other devices (RMSSD), and why your own trend matters more than a table.</p>
+      <div class="meta">
+        <span>Published &middot; November 29, 2026</span>
+        <a href="#sources">9 sources</a>
+      </div>
+    </header>
+
+    <div class="doc guide">
+      <nav class="toc plate" aria-label="Contents">
+        <p class="label label--quiet">On this page</p>
+        <ol>
+          <li><a href="#what-hrv-is"><span class="no">01</span> What HRV is</a></li>
+          <li><a href="#why-apple-watch-numbers-differ-from-other-devices"><span class="no">02</span> Why Apple Watch numbers differ from other devices</a></li>
+          <li><a href="#typical-hrv-by-age"><span class="no">03</span> Typical HRV by age</a></li>
+          <li><a href="#why-your-own-trend-matters-more-than-a-table"><span class="no">04</span> Why your own trend matters more than a table</a></li>
+          <li><a href="#what-this-means-for-you"><span class="no">05</span> What this means for you</a></li>
+          <li><a href="#sources"><span class="no">06</span> Sources</a></li>
+        </ol>
+      </nav>
+      <div class="guide__main">
+        <article class="prose plate">
+<p>There is no single "good" HRV.
+In a study of 1,906 healthy adults, the average short-term HRV (SDNN) was about 50 ms at ages 25 to 34 and about 30 ms at ages 65 to 74, and people of the same age differed a lot.
+The most useful comparison is your own usual range, measured the same way by the same watch.</p>
+<h2 id="what-hrv-is">What HRV is</h2>
+<p>Heart rate variability (HRV) is the small change in time from one heartbeat to the next, measured in milliseconds (ms).
+A healthy heart does not beat like a metronome.
+At rest, a higher HRV usually means a stronger influence of the "rest and digest" side of the nervous system.</p>
+<p>HRV moves with age, fitness, breathing, body position, time of day, stress, alcohol and illness.
+That is why one reading tells you little, and a run of readings tells you more.</p>
+<h2 id="why-apple-watch-numbers-differ-from-other-devices">Why Apple Watch numbers differ from other devices</h2>
+<p>There are many ways to calculate HRV.
+Two are common in apps:</p>
+<ul>
+<li><strong>SDNN</strong> is the standard deviation of the normal intervals between beats.
+  Both sides of the nervous system feed into it.</li>
+<li><strong>RMSSD</strong> looks at the difference between each beat and the next.
+  It mostly reflects the "rest and digest" side.</li>
+</ul>
+<p>The HRV that Apple Watch saves in Apple Health is SDNN, as Apple's own HealthKit documentation states.
+Other devices and apps often report RMSSD.
+The two are different numbers, so a value from one cannot be compared with a value from the other.</p>
+<p>The length of the recording matters too.
+SDNN grows with the length of the recording, and a review of HRV norms warns that values from recordings of different lengths are not interchangeable.
+The same review gives 24-hour SDNN values of about 150 to 160 ms in adults aged 25 to 41, against about 50 ms for 5-minute recordings.
+Researchers who used Apple Watch data describe each watch reading as a 1-minute SDNN estimate, which is shorter again.</p>
+<p>In September 2026 Apple added two HRV views on Apple Watch Series 12 and Ultra 4: "recovery HRV", which Apple compares with your personal baseline, and "overall HRV".
+Apple's announcement does not say which formula each one uses, so this guide does not guess.</p>
+<p>Wrist readings also carry error.
+In a 2024 study of 39 adults, Apple Watch Series 9 and Ultra 2 read HRV about 8 ms lower on average than a chest strap with research software, and single readings were off by about 20 ms on average.
+Resting heart rate from the same watches was close to the chest strap.</p>
+<h2 id="typical-hrv-by-age">Typical HRV by age</h2>
+<p>The table comes from the KORA study in Germany: 5-minute ECG recordings, lying down at rest, in healthy adults who took no heart medicines.
+Each cell shows the average for women, then for men, in milliseconds.
+These are not Apple Watch readings.
+Use the table for the shape of the change with age, not as a pass mark.</p>
+<div class="prose__table"><table>
+<thead>
+<tr>
+<th>Age</th>
+<th>SDNN (ms)</th>
+<th>RMSSD (ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25 to 34</td>
+<td>49 / 50</td>
+<td>43 / 40</td>
+</tr>
+<tr>
+<td>35 to 44</td>
+<td>45 / 45</td>
+<td>35 / 32</td>
+</tr>
+<tr>
+<td>45 to 54</td>
+<td>37 / 37</td>
+<td>26 / 23</td>
+</tr>
+<tr>
+<td>55 to 64</td>
+<td>31 / 33</td>
+<td>21 / 20</td>
+</tr>
+<tr>
+<td>65 to 74</td>
+<td>28 / 30</td>
+<td>19 / 19</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three things stand out.
+First, HRV falls with age, and RMSSD falls faster than SDNN.
+An older study of 24-hour recordings found the same: RMSSD fell to about half of its value in young people by the sixth decade of life and then levelled off.
+Second, in this study women and men of the same age did not differ in SDNN or RMSSD.
+Third, the spread inside each age group is wide.
+The standard deviation in each group was 11 to 23 ms, about 40% of the average or more, so two healthy people of the same age can have very different values.</p>
+<h2 id="why-your-own-trend-matters-more-than-a-table">Why your own trend matters more than a table</h2>
+<p>A table compares you with strangers who were measured in a different way.
+Your watch compares you with yourself, with the same sensor, the same formula and the same wrist.
+That is a much fairer test.</p>
+<p>Your HRV also moves for reasons that have nothing to do with long-term health.
+In more than 4,000 Finnish employees, alcohol lowered the "rest and digest" activity of the nervous system in the first hours of sleep, and the effect grew with the dose.
+It showed even after a small amount.
+Apple also names medicines, changes in altitude and illness as things that can move your overnight readings.</p>
+<p>Apple uses the same logic: it compares recovery HRV with your personal baseline, not with a population table.</p>
+<p>A few rules make your own data easier to read:</p>
+<ul>
+<li>Look at averages over a week or more, not at one reading.</li>
+<li>Compare readings taken in the same way, for example overnight readings with overnight readings.</li>
+<li>Ask what changed when your HRV drops for a few days: sleep, alcohol, training, stress or illness.</li>
+<li>Do not compare your Apple Watch value with an RMSSD value from another device or a friend.</li>
+</ul>
+<h2 id="what-this-means-for-you">What this means for you</h2>
+<ul>
+<li>A "good" HRV is one that is normal for you and steady or rising over months.</li>
+<li>Age tables show that HRV falls with age and that people differ widely.
+  They cannot grade your number.</li>
+<li>Apple Watch HRV is SDNN from short readings, so it will not match RMSSD from other devices or 24-hour values from a clinic.</li>
+<li>Single readings are noisy.
+  Trends over weeks are much more reliable.</li>
+</ul>
+<p>Research links low HRV with higher health risk in groups of people, but a wrist reading cannot tell you anything like that about yourself.
+If you have symptoms or worries about your heart, talk to a doctor.</p>
+<p>Sleep Stats reads the HRV your Apple Watch saves in Apple Health and shows it with your other overnight vitals.
+Its recovery reading compares last night's HRV and resting heart rate with your own baseline, and the Almanac shows the trend over weeks and months.</p>
+<p>For the heart rate side of the same picture, read <a href="good-sleeping-heart-rate.html">What is a good sleeping heart rate?</a>.
+For how well the watch measures sleep itself, read <a href="apple-watch-sleep-tracking-accuracy.html">How accurate is Apple Watch sleep tracking?</a>.
+Questions about the app are in the <a href="../faq.html">FAQ</a>.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://doi.org/10.1371/journal.pone.0118308" rel="noopener">Voss, A., Schroeder, R., Heitmann, A., Peters, A., Perz, S. (2015). Short-term heart rate variability - influence of gender and age in healthy subjects. PLoS One, 10(3), e0118308.</a></li>
+            <li><a href="https://doi.org/10.3389/fpubh.2017.00258" rel="noopener">Shaffer, F., Ginsberg, J. P. (2017). An overview of heart rate variability metrics and norms. Frontiers in Public Health, 5, 258.</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/9502641/" rel="noopener">Umetani, K., Singer, D. H., McCraty, R., Atkinson, M. (1998). Twenty-four hour time domain heart rate variability and heart rate - relations to age and gender over nine decades. Journal of the American College of Cardiology, 31(3), 593-601.</a></li>
+            <li><a href="https://doi.org/10.3390/s24196220" rel="noopener">O&#x27;Grady, B., Lambe, R., Baldwin, M., Acheson, T., Doherty, C. (2024). The validity of Apple Watch Series 9 and Ultra 2 for serial measurements of heart rate variability and resting heart rate. Sensors, 24(19), 6220.</a></li>
+            <li><a href="https://doi.org/10.1038/s41370-026-00970-8" rel="noopener">Zhang, X., Park, S. K., Smith, L. M., Neitzel, R. L. (2026). Association between environmental and headphone noise and heart rate variability - observations from Apple Hearing Study cohort. Journal of Exposure Science and Environmental Epidemiology.</a></li>
+            <li><a href="https://doi.org/10.2196/mental.9519" rel="noopener">Pietilä, J., et al. (2018). Acute effect of alcohol intake on cardiovascular autonomic regulation during the first hours of sleep in a large real-world sample of Finnish employees. JMIR Mental Health, 5(1), e23.</a></li>
+            <li><a href="https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn" rel="noopener">Apple. heartRateVariabilitySDNN. HealthKit, Apple Developer Documentation.</a></li>
+            <li><a href="https://support.apple.com/guide/watch/vitals-apd15aa7ed96/watchos" rel="noopener">Apple. Track your vitals on Apple Watch. Apple Watch User Guide.</a></li>
+            <li><a href="https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/" rel="noopener">Apple (2026). Introducing Apple Watch Series 12 with the all-new Health Sensing System. Apple Newsroom.</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/" aria-current="page">Guides</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>

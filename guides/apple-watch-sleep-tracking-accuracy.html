@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>How accurate is Apple Watch sleep tracking? - Sleep Stats</title>
+<meta name="description" content="What lab studies against polysomnography show about Apple Watch sleep tracking: strong on sleep time, weaker on quiet wake and deep sleep, and how to read it." />
+<link rel="canonical" href="https://sleepstats.app/guides/apple-watch-sleep-tracking-accuracy" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/guides/apple-watch-sleep-tracking-accuracy" />
+<meta property="og:title" content="How accurate is Apple Watch sleep tracking? - Sleep Stats" />
+<meta property="og:description" content="What lab studies against polysomnography show about Apple Watch sleep tracking: strong on sleep time, weaker on quiet wake and deep sleep, and how to read it." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How accurate is Apple Watch sleep tracking? - Sleep Stats" />
+<meta name="twitter:description" content="What lab studies against polysomnography show about Apple Watch sleep tracking: strong on sleep time, weaker on quiet wake and deep sleep, and how to read it." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How accurate is Apple Watch sleep tracking?",
+      "description": "What lab studies against polysomnography show about Apple Watch sleep tracking: strong on sleep time, weaker on quiet wake and deep sleep, and how to read it.",
+      "url": "https://sleepstats.app/guides/apple-watch-sleep-tracking-accuracy",
+      "mainEntityOfPage": "https://sleepstats.app/guides/apple-watch-sleep-tracking-accuracy",
+      "image": "https://sleepstats.app/img/og.jpg",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "citation": [
+        "https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf",
+        "https://doi.org/10.3390/s24206532",
+        "https://doi.org/10.1093/sleepadvances/zpaf021",
+        "https://doi.org/10.1016/j.sleep.2026.109059",
+        "https://doi.org/10.5664/jcsm.11460"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sleepstats.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How accurate is Apple Watch sleep tracking?",
+          "item": "https://sleepstats.app/guides/apple-watch-sleep-tracking-accuracy"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/" aria-current="page">Guides</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All guides</a>
+      <p class="label">Sleep tracking</p>
+      <h1 class="display">How accurate is Apple Watch sleep tracking?</h1>
+      <p class="lede">What lab studies against polysomnography show about Apple Watch sleep tracking: strong on sleep time, weaker on quiet wake and deep sleep, and how to read it.</p>
+      <div class="meta">
+        <span>Published &middot; November 29, 2026</span>
+        <a href="#sources">5 sources</a>
+      </div>
+    </header>
+
+    <div class="doc guide">
+      <nav class="toc plate" aria-label="Contents">
+        <p class="label label--quiet">On this page</p>
+        <ol>
+          <li><a href="#how-sleep-trackers-are-tested"><span class="no">01</span> How sleep trackers are tested</a></li>
+          <li><a href="#what-apples-own-validation-found"><span class="no">02</span> What Apple&#x27;s own validation found</a></li>
+          <li><a href="#what-independent-studies-found"><span class="no">03</span> What independent studies found</a></li>
+          <li><a href="#where-it-is-strong-and-where-it-is-weak"><span class="no">04</span> Where it is strong and where it is weak</a></li>
+          <li><a href="#how-to-read-your-own-data"><span class="no">05</span> How to read your own data</a></li>
+          <li><a href="#what-this-means-for-you"><span class="no">06</span> What this means for you</a></li>
+          <li><a href="#sources"><span class="no">07</span> Sources</a></li>
+        </ol>
+      </nav>
+      <div class="guide__main">
+        <article class="prose plate">
+<p>Apple Watch is good at telling sleep from wake: in Apple's own test it found about 97% of true sleep, and independent lab studies find its total sleep time close to the lab's.
+It is weaker at noticing when you lie awake but still, and at sorting the sleep stages, above all deep sleep, which it often labels as "Core".
+Use it to follow trends over weeks, not as a lab-grade reading of one night.</p>
+<h2 id="how-sleep-trackers-are-tested">How sleep trackers are tested</h2>
+<p>The reference method is polysomnography (PSG): a night in a sleep lab, or at home with lab equipment, with sensors for brain waves, eye movements, muscle tone, heart and breathing.
+Trained staff score every 30 seconds of the night as awake, N1, N2, N3 (deep) or REM.
+A tracker is then compared with the lab, 30 seconds at a time.</p>
+<p>Three plain terms help:</p>
+<ul>
+<li><strong>Sensitivity for sleep:</strong> of all the real sleep, how much the tracker also called sleep.</li>
+<li><strong>Specificity for wake:</strong> of all the real wake, how much the tracker also called wake.</li>
+<li><strong>Kappa:</strong> one number for agreement across all stages, corrected for luck.
+  0 is chance and 1 is perfect.
+  The studies below call a kappa above about 0.6 substantial, and 0.4 to 0.6 moderate.</li>
+</ul>
+<p>Apple Watch does not record brain waves.
+Its sleep stages come from the motion sensor, which picks up body movement and the small movements of breathing.
+That is the main reason for the limits below.</p>
+<h2 id="what-apples-own-validation-found">What Apple's own validation found</h2>
+<p>Apple tested its method against lab recordings in 299 nights from 166 adults who were not used to build it.
+Most of those nights were in a lab.
+In 2025 Apple updated the method (iOS 26 and watchOS 26) and tested it again on the same nights.</p>
+<div class="prose__table"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>2022</th>
+<th>2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sleep found</td>
+<td>97.9%</td>
+<td>96.8%</td>
+</tr>
+<tr>
+<td>Wake found</td>
+<td>75.0%</td>
+<td>78.9%</td>
+</tr>
+<tr>
+<td>Awake correct</td>
+<td>70%</td>
+<td>79%</td>
+</tr>
+<tr>
+<td>REM correct</td>
+<td>78%</td>
+<td>82%</td>
+</tr>
+<tr>
+<td>Core correct</td>
+<td>83%</td>
+<td>82%</td>
+</tr>
+<tr>
+<td>Deep correct</td>
+<td>62%</td>
+<td>68%</td>
+</tr>
+<tr>
+<td>Kappa</td>
+<td>0.63</td>
+<td>0.68</td>
+</tr>
+</tbody>
+</table></div>
+<p>"Sleep found" and "wake found" are the median sensitivity and specificity per night.
+The "correct" rows show how much of each real stage the watch put in the matching stage: Awake, REM, Core (N1 and N2) or Deep (N3).</p>
+<p>Mistakes between very different states were rare: less than 1% of deep sleep was called Awake.
+The most common mistake was deep sleep called Core: 38% of deep sleep with the 2022 method and 32% with the 2025 method.
+Agreement was lower on nights with many stage changes and with more breathing pauses.
+In a separate group of 236 patients who came for a clinical sleep study, the 2025 method reached a kappa of 0.66.</p>
+<p>These are Apple's own figures in Apple's own paper, not an independent peer-reviewed study.
+They are still useful, because Apple shows the full table of errors and not only the good numbers.</p>
+<h2 id="what-independent-studies-found">What independent studies found</h2>
+<p>Independent studies tested older Apple Watch models and versions of the method from before the 2025 update.</p>
+<ul>
+<li><strong>Robbins and colleagues, 2024.</strong> 35 healthy adults aged 20 to 50, one night in a lab, Apple Watch Series 8.
+  The watch found 97% of sleep.
+  It caught 86.1% of light sleep, 82.6% of REM and 50.5% of deep sleep.
+  On average it reported 45 minutes more light sleep and 43 minutes less deep sleep than the lab, and total sleep time was similar to the lab.
+  One author advises a ring maker, which the paper discloses.</li>
+<li><strong>Schyvens and colleagues, 2025.</strong> 62 adults in a sleep lab, many with sleep apnea, six devices.
+  The Apple Watch Series 8 had the highest agreement of the six (kappa 0.53) and the smallest average error for total sleep time, 28 minutes.
+  It labelled 83.3% of light sleep, 68.6% of REM and 50.7% of deep sleep correctly.
+  It called 47.7% of deep sleep and 42.1% of wake "light".</li>
+<li><strong>Alhejaili and colleagues, 2026.</strong> 19 healthy adults with home PSG, Apple Watch Series 7.
+  The watch reported 74 minutes less light sleep and 30 minutes more REM than PSG.
+  The authors ranked it first of three devices, but called agreement with PSG generally weak for stage minutes.</li>
+<li><strong>Lee and colleagues, 2025.</strong> A meta-analysis of 24 studies of wrist trackers from many brands found that, as a group, they differed from PSG on total sleep time by about 17 minutes and were less reliable than PSG for sleep efficiency and time to fall asleep.</li>
+</ul>
+<p>Small studies, different watch models and different software versions explain much of the spread between these numbers.</p>
+<h2 id="where-it-is-strong-and-where-it-is-weak">Where it is strong and where it is weak</h2>
+<p>Strong:</p>
+<ul>
+<li><strong>Asleep or awake across the night.</strong> All studies agree that the watch finds most real sleep.</li>
+<li><strong>Total sleep time.</strong> Average errors in the best studies are in the tens of minutes.</li>
+<li><strong>Bedtime, wake time and how regular they are.</strong> These follow from the sleep and wake periods.</li>
+</ul>
+<p>Weak:</p>
+<ul>
+<li><strong>Quiet wake.</strong> If you lie still and awake, the watch may count it as sleep.
+  About a fifth to a quarter of real wake was missed in Apple's test.</li>
+<li><strong>Deep sleep.</strong> Every study finds that the watch often calls deep sleep "Core", so watch deep sleep usually reads lower than a lab would.</li>
+<li><strong>Stage minutes on one night.</strong> A single night can be off by half an hour or more for one stage.</li>
+<li><strong>Disturbed sleep.</strong> Agreement drops with frequent stage changes and with sleep apnea.</li>
+</ul>
+<p>Apple says its sleep stages are not intended for clinical use.
+A watch cannot diagnose insomnia, sleep apnea or any other sleep disorder.</p>
+<h2 id="how-to-read-your-own-data">How to read your own data</h2>
+<ol>
+<li><strong>Look at weekly averages.</strong> Random errors on single nights partly even out over many nights.</li>
+<li><strong>Compare yourself with yourself.</strong> Same watch, same wrist, same settings.
+   A change of your own pattern means more than a gap to a table.</li>
+<li><strong>Trust duration more than stages.</strong> Total sleep and timing are the most reliable numbers.
+   Deep and REM minutes are estimates.</li>
+<li><strong>Wear it well.</strong> A snug fit, enough charge for the night, and the watch on during the whole sleep period.
+   Apple writes full stages to Apple Health only for sleep sessions longer than three hours.
+   Shorter sessions get asleep and awake only.</li>
+<li><strong>Do not compare a watch's deep sleep with lab tables.</strong> The watch tends to undercount it.
+   See <a href="how-much-deep-sleep.html">How much deep sleep do you need?</a>.</li>
+</ol>
+<h2 id="what-this-means-for-you">What this means for you</h2>
+<p>Apple Watch is one of the better wrist trackers in the published tests, and it is good enough to show how long you sleep and how your sleep changes over weeks.
+It is not a sleep lab.
+Read stage minutes, especially deep sleep, as rough estimates, and talk to a doctor if your sleep troubles you, whatever the watch says.</p>
+<p>Sleep Stats uses the sleep stages your Apple Watch records in Apple Health, so the limits above apply to it too.
+Its Almanac shows weeks and months of history, which is where a watch is most reliable.</p>
+<p>Related guides: <a href="sleep-debt.html">Sleep debt: what it is and how to pay it back</a> and <a href="hrv-by-age.html">What is a good HRV for your age?</a>.
+If the app shows different numbers from Apple Health, the <a href="../faq.html">FAQ</a> explains why.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf" rel="noopener">Apple (2025). Estimating sleep stages from Apple Watch (updated October 2025).</a></li>
+            <li><a href="https://doi.org/10.3390/s24206532" rel="noopener">Robbins, R., et al. (2024). Accuracy of three commercial wearable devices for sleep tracking in healthy adults. Sensors, 24(20), 6532.</a></li>
+            <li><a href="https://doi.org/10.1093/sleepadvances/zpaf021" rel="noopener">Schyvens, A. M., et al. (2025). A performance validation of six commercial wrist-worn wearable sleep-tracking devices for sleep stage scoring compared to polysomnography. Sleep Advances, 6(2), zpaf021.</a></li>
+            <li><a href="https://doi.org/10.1016/j.sleep.2026.109059" rel="noopener">Alhejaili, F., et al. (2026). Performance of three consumer sleep-tracking devices compared with actigraphy and polysomnography. Sleep Medicine, 146, 109059.</a></li>
+            <li><a href="https://doi.org/10.5664/jcsm.11460" rel="noopener">Lee, Y. J., Lee, J. Y., Cho, J. H., Kang, Y. J., Choi, J. H. (2025). Performance of consumer wrist-worn sleep tracking devices compared to polysomnography - a meta-analysis. Journal of Clinical Sleep Medicine, 21(3), 573-582.</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/" aria-current="page">Guides</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>
