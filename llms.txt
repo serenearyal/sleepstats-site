@@ -22,6 +22,11 @@ Facts:
 
 ## Guides
 
+- [What is a normal blood oxygen level during sleep?](https://sleepstats.app/guides/normal-blood-oxygen-during-sleep): Typical blood oxygen during sleep in healthy people, why a small dip at night is normal, how Apple Watch measures it, how far one reading can be off, and when to talk to a doctor.
+- [How much awake time at night is normal?](https://sleepstats.app/guides/awake-time-at-night): How many minutes awake at night experts count as good sleep, what a good sleep efficiency is, why awake time grows with age, and how Apple Watch counts the time you are awake.
+- [What does wrist temperature on Apple Watch mean?](https://sleepstats.app/guides/apple-watch-wrist-temperature): What the wrist temperature number in Apple Health is, why it is shown as a change from your baseline, what moves it (alcohol, a warm room, illness, the menstrual cycle) and what it cannot tell you.
+- [Apple Watch vs Oura Ring for sleep tracking](https://sleepstats.app/guides/apple-watch-vs-oura): A fair comparison of Apple Watch and Oura Ring 5 for sleep - battery, comfort, sleep stages in a lab study, scores, vitals, phones and cost model - with what each does better.
+- [How does alcohol change your HRV and sleeping heart rate?](https://sleepstats.app/guides/alcohol-hrv-sleeping-heart-rate): What studies show about alcohol and the night - a higher sleeping heart rate, a lower HRV, more broken sleep late in the night - how big the change is per drink, and how it shows on Apple Watch.
 - [What is a good sleep score?](https://sleepstats.app/guides/sleep-score-explained): What sleep scores measure, how Apple's own score is built, why apps give different numbers for the same night, and how to read your own score without worry.
 - [Sleep debt: what it is and how to pay it back](https://sleepstats.app/guides/sleep-debt): What lab studies show about lost sleep and recovery sleep, how to count your own sleep debt, and a realistic plan to pay it back over days, not one lie-in.
 - [Does a regular bedtime matter more than sleep length?](https://sleepstats.app/guides/sleep-consistency): What a UK Biobank study of 61,000 adults found about regular sleep times, sleep length and risk of death, what it cannot prove, and how to keep steady times.
