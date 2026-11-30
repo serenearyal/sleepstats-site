@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>Resting heart rate vs sleeping heart rate - Sleep Stats</title>
+<meta name="description" content="How Apple Watch works out resting heart rate, how a sleeping heart rate differs, why the two numbers do not match, and which one to watch for what." />
+<link rel="canonical" href="https://sleepstats.app/guides/resting-vs-sleeping-heart-rate" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/guides/resting-vs-sleeping-heart-rate" />
+<meta property="og:title" content="Resting heart rate vs sleeping heart rate - Sleep Stats" />
+<meta property="og:description" content="How Apple Watch works out resting heart rate, how a sleeping heart rate differs, why the two numbers do not match, and which one to watch for what." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Resting heart rate vs sleeping heart rate - Sleep Stats" />
+<meta name="twitter:description" content="How Apple Watch works out resting heart rate, how a sleeping heart rate differs, why the two numbers do not match, and which one to watch for what." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Resting heart rate vs sleeping heart rate",
+      "description": "How Apple Watch works out resting heart rate, how a sleeping heart rate differs, why the two numbers do not match, and which one to watch for what.",
+      "url": "https://sleepstats.app/guides/resting-vs-sleeping-heart-rate",
+      "mainEntityOfPage": "https://sleepstats.app/guides/resting-vs-sleeping-heart-rate",
+      "image": "https://sleepstats.app/img/og.jpg",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "citation": [
+        "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/restingheartrate",
+        "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartrate",
+        "https://support.apple.com/guide/watch/check-your-heart-rate-apda88aefe4c/watchos",
+        "https://support.apple.com/en-us/120142",
+        "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+        "https://doi.org/10.1371/journal.pone.0227709",
+        "https://pubmed.ncbi.nlm.nih.gov/11903855/",
+        "https://doi.org/10.2147/NSS.S155733",
+        "https://doi.org/10.2196/mental.9519",
+        "https://doi.org/10.3390/s24196220"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://sleepstats.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Resting heart rate vs sleeping heart rate",
+          "item": "https://sleepstats.app/guides/resting-vs-sleeping-heart-rate"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/" aria-current="page">Guides</a></li>
+      <li><a href="../tools/">Tools</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All guides</a>
+      <p class="label">Heart rate</p>
+      <h1 class="display">Resting heart rate vs sleeping heart rate</h1>
+      <p class="lede">How Apple Watch works out resting heart rate, how a sleeping heart rate differs, why the two numbers do not match, and which one to watch for what.</p>
+      <div class="meta">
+        <span>Published &middot; November 29, 2026</span>
+        <a href="#sources">10 sources</a>
+      </div>
+    </header>
+
+    <div class="doc guide">
+      <nav class="toc plate" aria-label="Contents">
+        <p class="label label--quiet">On this page</p>
+        <ol>
+          <li><a href="#how-apple-defines-resting-heart-rate"><span class="no">01</span> How Apple defines resting heart rate</a></li>
+          <li><a href="#what-a-sleeping-heart-rate-is"><span class="no">02</span> What a sleeping heart rate is</a></li>
+          <li><a href="#why-the-two-numbers-do-not-match"><span class="no">03</span> Why the two numbers do not match</a></li>
+          <li><a href="#which-one-to-watch-for-what"><span class="no">04</span> Which one to watch for what</a></li>
+          <li><a href="#what-this-means-for-you"><span class="no">05</span> What this means for you</a></li>
+          <li><a href="#sources"><span class="no">06</span> Sources</a></li>
+        </ol>
+      </nav>
+      <div class="guide__main">
+        <article class="prose plate">
+<p>Resting heart rate is Apple's estimate of your lowest heart rate while you are still and at rest, worked out from calm moments across the day.
+Sleeping heart rate is your heart rate while you are asleep, usually shown as an average or a low point for the night.
+They are two different numbers: resting heart rate is the steadier long-term marker, and sleeping heart rate shows best how one night differs from the next.</p>
+<h2 id="how-apple-defines-resting-heart-rate">How Apple defines resting heart rate</h2>
+<p>Apple's HealthKit documentation describes resting heart rate as an estimate of your lowest heart rate during periods of rest.
+The watch works it out from "sedentary" heart rate samples taken through the day.
+A sample counts as sedentary when you have been still for at least 5 minutes before it.</p>
+<p>Apple adds two details:</p>
+<ul>
+<li>Just sitting down is not enough.
+  After a hard workout, your first still minutes are marked sedentary, but your heart rate is still well above its true resting level, and the estimate allows for that.</li>
+<li>The value can change during the day.
+  The estimate gets better as the day goes on, so the watch may replace an earlier value with a better one for the current or previous day.</li>
+</ul>
+<p>You see it as Resting Rate in the Heart Rate app on the watch, and under Heart in the Health app on iPhone.
+Apple does not say whether calm minutes during sleep count toward it.</p>
+<p>On Apple Watch the measure is close to a chest strap.
+In a 2024 study of 39 adults, resting heart rate from Series 9 and Ultra 2 differed from a chest strap by 0.08 bpm on average, with a typical error of 3.7 bpm per reading.</p>
+<h2 id="what-a-sleeping-heart-rate-is">What a sleeping heart rate is</h2>
+<p>During sleep, the watch keeps recording heart rate.
+Apple's Vitals app shows an overnight heart rate next to breathing rate, wrist temperature, blood oxygen and either sleep duration or HRV, depending on the model.
+Apple does not publish exactly how that overnight value is worked out.
+An app that reads Apple Health can work out its own sleeping average, or the lowest stretch of the night, from the heart rate samples saved while you slept.</p>
+<p>Your heart rate changes across the night:</p>
+<ul>
+<li>In a lab study of young healthy adults, the nervous system shifted toward "rest and digest" in non-REM sleep, while REM sleep looked more like being awake.</li>
+<li>Heart rate also followed the body clock, so it changed with the time of night, not only with the sleep stage.</li>
+</ul>
+<p>So a sleeping average mixes deep, light and REM sleep and short wakings.
+A night with more wake time or more REM can have a higher average for that reason alone.</p>
+<h2 id="why-the-two-numbers-do-not-match">Why the two numbers do not match</h2>
+<div class="prose__table"><table>
+<thead>
+<tr>
+<th></th>
+<th>Resting</th>
+<th>Sleeping</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>When</td>
+<td>Still moments</td>
+<td>Asleep</td>
+</tr>
+<tr>
+<td>Watch app</td>
+<td>Heart Rate</td>
+<td>Vitals</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Months</td>
+<td>Last night</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three reasons explain most of the gap:</p>
+<ul>
+<li><strong>Different moments.</strong> Resting heart rate comes from calm moments, which can include sitting at a desk with coffee.
+  A sleeping value comes only from sleep.</li>
+<li><strong>Different maths.</strong> A lowest value is lower than an average by definition.</li>
+<li><strong>People differ a lot.</strong> Many people's heart rate falls when they fall asleep, but not everyone's.
+  In 1,047 adults without sleep apnea studied in a sleep lab, only 13.5% had a non-REM heart rate at least 10% below their awake value, and almost half had a higher heart rate in non-REM sleep than while awake in the lab.</li>
+</ul>
+<p>Other makers use other definitions too.
+In a study of 92,457 Fitbit users, resting heart rate was worked out mainly from periods of sleep and was meant to match a reading taken lying down just after waking.
+Its average was 65.5 bpm.
+So a "resting heart rate" from another device is not the same number as Apple's, even on the same person.</p>
+<p>The common rule of 60 to 100 bpm from the American Heart Association is for an adult who is awake, sitting or lying down, calm and well.
+It does not fit sleep, where values in the 50s or lower are common.</p>
+<h2 id="which-one-to-watch-for-what">Which one to watch for what</h2>
+<p><strong>Resting heart rate for the long term.</strong>
+It is steady from day to day, so small changes over months stand out.
+In the Fitbit study, most people's resting heart rate moved only about 3 bpm in a typical week.
+The same study found a small seasonal swing, lowest in July and highest in January in US data, so compare the same months when you look back a year.
+The American Heart Association notes that medicines such as beta blockers and calcium channel blockers lower heart rate, so a new medicine can shift the whole line.</p>
+<p><strong>Sleeping heart rate for last night.</strong>
+It reacts quickly to things that happened yesterday:</p>
+<ul>
+<li><strong>Alcohol.</strong> In 4,098 Finnish employees, heart rate in the first 3 hours of sleep was 1.4 bpm higher after low intake, 4.0 bpm higher after moderate intake and 8.7 bpm higher after high intake, compared with the same people's nights without alcohol.</li>
+<li><strong>Heat, stress and pain.</strong> The American Heart Association lists heat, strong feelings and pain among the things that raise heart rate.</li>
+<li><strong>Illness, medicines and altitude.</strong> Apple lists these, with alcohol, as factors that can move your overnight vitals.</li>
+</ul>
+<p>Apple's Vitals app works this way too.
+It needs 7 nights of sleep with the watch to learn your typical range, and it notifies you the next morning when several overnight metrics fall outside it.
+On Series 12 and Ultra 4, Apple also adds resting heart rate and HRV to a daytime view.</p>
+<h2 id="what-this-means-for-you">What this means for you</h2>
+<ul>
+<li>Do not expect your resting and sleeping numbers to match.
+  Compare each one only with itself.</li>
+<li>Use resting heart rate to follow fitness and health over months.</li>
+<li>Use sleeping heart rate to see how last night went, and look for simple causes when it is high: alcohol, a warm room, stress, a hard day or the start of a cold.</li>
+<li>Compare numbers from the same watch only.
+  Other devices define resting heart rate differently.</li>
+<li>Wear the watch snugly at night for cleaner readings.</li>
+</ul>
+<p>A watch is not a medical device.
+If your heart rate stays well outside your usual range for days, or comes with symptoms such as chest pain, fainting, shortness of breath or a racing heart at rest, talk to a doctor.</p>
+<p>Sleep Stats shows your overnight heart rate with your other vitals, from the data your Apple Watch saves in Apple Health.
+Its recovery reading compares last night's resting heart rate and HRV with your own baseline.</p>
+<p>For typical values during sleep, read <a href="good-sleeping-heart-rate.html">What is a good sleeping heart rate?</a>.
+For the other half of a recovery reading, read <a href="low-hrv-meaning.html">Why is my HRV low?</a>.
+More about the app is in the <a href="../faq.html">FAQ</a>.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/restingheartrate" rel="noopener">Apple. restingHeartRate. HealthKit, Apple Developer Documentation.</a></li>
+            <li><a href="https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartrate" rel="noopener">Apple. heartRate. HealthKit, Apple Developer Documentation.</a></li>
+            <li><a href="https://support.apple.com/guide/watch/check-your-heart-rate-apda88aefe4c/watchos" rel="noopener">Apple. Check your heart rate on Apple Watch. Apple Watch User Guide.</a></li>
+            <li><a href="https://support.apple.com/en-us/120142" rel="noopener">Apple. Track your overnight and daytime vitals with Apple Watch. Apple Support.</a></li>
+            <li><a href="https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse" rel="noopener">American Heart Association. All about heart rate (pulse).</a></li>
+            <li><a href="https://doi.org/10.1371/journal.pone.0227709" rel="noopener">Quer, G., Gouda, P., Galarnyk, M., Topol, E. J., Steinhubl, S. R. (2020). Inter- and intraindividual variability in daily resting heart rate and its associations with age, sex, sleep, BMI, and time of year - retrospective, longitudinal cohort study of 92,457 adults. PLoS One, 15(2), e0227709.</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/11903855/" rel="noopener">Trinder, J., et al. (2001). Autonomic activity during human sleep as a function of time and sleep stage. Journal of Sleep Research, 10(4), 253-264.</a></li>
+            <li><a href="https://doi.org/10.2147/NSS.S155733" rel="noopener">Huang, Z., Goparaju, B., Chen, H., Bianchi, M. T. (2018). Heart rate phenotypes and clinical correlates in a large cohort of adults without sleep apnea. Nature and Science of Sleep, 10, 111-125.</a></li>
+            <li><a href="https://doi.org/10.2196/mental.9519" rel="noopener">Pietilä, J., et al. (2018). Acute effect of alcohol intake on cardiovascular autonomic regulation during the first hours of sleep in a large real-world sample of Finnish employees. JMIR Mental Health, 5(1), e23.</a></li>
+            <li><a href="https://doi.org/10.3390/s24196220" rel="noopener">O&#x27;Grady, B., Lambe, R., Baldwin, M., Acheson, T., Doherty, C. (2024). The validity of Apple Watch Series 9 and Ultra 2 for serial measurements of heart rate variability and resting heart rate. Sensors, 24(19), 6220.</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../tools/">Tools</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>
