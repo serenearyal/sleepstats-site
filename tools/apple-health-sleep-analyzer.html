@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>Apple Health export sleep analyzer - Sleep Stats</title>
+<meta name="description" content="Drop the export from the iPhone Health app and see your sleep - time asleep, bedtimes, stages, sleep debt and sources. It runs in your browser; the file never leaves your device." />
+<link rel="canonical" href="https://sleepstats.app/tools/apple-health-sleep-analyzer" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/tools/apple-health-sleep-analyzer" />
+<meta property="og:title" content="Apple Health export sleep analyzer - Sleep Stats" />
+<meta property="og:description" content="Drop the export from the iPhone Health app and see your sleep - time asleep, bedtimes, stages, sleep debt and sources. It runs in your browser; the file never leaves your device." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Apple Health export sleep analyzer - Sleep Stats" />
+<meta name="twitter:description" content="Drop the export from the iPhone Health app and see your sleep - time asleep, bedtimes, stages, sleep debt and sources. It runs in your browser; the file never leaves your device." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Apple Health export sleep analyzer",
+      "description": "Drop the export from the iPhone Health app and see your sleep - time asleep, bedtimes, stages, sleep debt and sources. It runs in your browser; the file never leaves your device.",
+      "url": "https://sleepstats.app/tools/apple-health-sleep-analyzer",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://sleepstats.app/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Apple Health export sleep analyzer",
+          "item": "https://sleepstats.app/tools/apple-health-sleep-analyzer"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/">Guides</a></li>
+      <li><a href="../tools/" aria-current="page">Tools</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All tools</a>
+      <p class="label">Free tool</p>
+      <h1 class="display">Apple Health export sleep analyzer</h1>
+      <p class="lede">Drop the file that the iPhone Health app exports and see your sleep: the time asleep, your bedtimes, the stages, your sleep debt and where the data came from.
+Your file stays on this device: the page reads it in your browser and sends nothing anywhere.</p>
+      <div class="meta">
+        <span>Published &middot; November 30, 2026</span>
+        <a href="#sources">1 source</a>
+      </div>
+    </header>
+
+    <section class="tool raised" aria-label="Apple Health export sleep analyzer">
+<div class="tl tl-hx" id="hx">
+  <noscript><p class="tl-noscript">This tool needs JavaScript. It runs on this page only: your file is never uploaded.</p></noscript>
+
+  <div class="hx-pick" id="hx-pick">
+    <label class="hx-drop" id="hx-drop" for="hx-file">
+      <svg class="hx-drop__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M30.5 8.5a15.5 15.5 0 1 0 9 26.9A17 17 0 0 1 30.5 8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M24 22v14m-5.5-5.5L24 36l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="hx-drop__title">Drop export.zip here</span>
+      <span class="hx-drop__or">or</span>
+      <span class="tl-btn hx-drop__btn">Choose a file</span>
+      <input class="sr-only" id="hx-file" type="file" accept=".zip,.xml,application/zip,text/xml,application/xml" />
+    </label>
+    <p class="hx-promise"><strong>Your file stays on this device.</strong> This page reads it in your browser and sends nothing anywhere. It works offline: load the page, turn on airplane mode, and try.</p>
+  </div>
+
+  <div class="hx-progress" id="hx-progress" hidden>
+    <p class="label" id="hx-progress-label">Reading</p>
+    <p class="tl-big numeral" id="hx-pct">0<small>%</small></p>
+    <div class="hx-bar well"><span class="hx-bar__fill" id="hx-bar"></span></div>
+    <p class="tl-fine" id="hx-progress-note">A large export takes a minute or two.</p>
+    <div class="tl-actions"><button class="tl-btn" type="button" id="hx-cancel">Cancel</button></div>
+  </div>
+
+  <div class="hx-message" id="hx-message" hidden>
+    <h2 class="tl-plan__title" id="hx-msg-title"></h2>
+    <p id="hx-msg-text"></p>
+    <div class="tl-actions"><button class="tl-btn" type="button" id="hx-msg-again">Choose another file</button></div>
+  </div>
+
+  <div class="hx-result" id="hx-result" hidden>
+    <div class="hx-controls">
+      <fieldset class="tl-field">
+        <legend class="label label--quiet">Nights</legend>
+        <div class="tl-seg well">
+          <label><input type="radio" name="hx-days" value="30" checked /><span>Last 30</span></label>
+          <label><input type="radio" name="hx-days" value="90" /><span>Last 90</span></label>
+          <label><input type="radio" name="hx-days" value="0" /><span>All</span></label>
+        </div>
+      </fieldset>
+      <div class="tl-field">
+        <label class="label label--quiet" for="hx-goal">Sleep goal</label>
+        <div class="tl-select well">
+          <select id="hx-goal">
+            <option value="6">6 h</option>
+            <option value="6.5">6 h 30 min</option>
+            <option value="7">7 h</option>
+            <option value="7.5">7 h 30 min</option>
+            <option value="8" selected>8 h</option>
+            <option value="8.5">8 h 30 min</option>
+            <option value="9">9 h</option>
+            <option value="9.5">9 h 30 min</option>
+            <option value="10">10 h</option>
+          </select>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="hx-hero">
+      <p class="label">Time asleep &middot; average a night</p>
+      <p class="tl-big numeral" id="hx-avg"></p>
+      <p class="hx-hero__sub" id="hx-range"></p>
+    </div>
+
+    <dl class="hx-facts">
+      <div class="hx-fact"><dt class="label label--quiet">Bedtime</dt><dd class="numeral" id="hx-bed"></dd><dd class="hx-fact__note">average</dd></div>
+      <div class="hx-fact"><dt class="label label--quiet">Wake time</dt><dd class="numeral" id="hx-wake"></dd><dd class="hx-fact__note">average</dd></div>
+      <div class="hx-fact"><dt class="label label--quiet">Bedtime spread</dt><dd class="numeral" id="hx-spread"></dd><dd class="hx-fact__note">standard deviation</dd></div>
+      <div class="hx-fact"><dt class="label label--quiet">Awake at night</dt><dd class="numeral" id="hx-awake"></dd><dd class="hx-fact__note" id="hx-awake-note">average</dd></div>
+    </dl>
+
+    <div class="hx-block">
+      <h2 class="hx-block__title">Sleep stages</h2>
+      <div id="hx-stages"></div>
+    </div>
+
+    <div class="hx-block hx-debt">
+      <h2 class="hx-block__title" id="hx-debt-kind">Sleep debt</h2>
+      <div class="hx-debt__row">
+        <p class="hx-debt__num numeral" id="hx-debt"></p>
+        <p class="tl-level" id="hx-debt-level"><span class="tl-dot"></span><span id="hx-debt-word"></span></p>
+      </div>
+      <p class="hx-text" id="hx-debt-text"></p>
+      <p class="tl-fine">The same rule as the <a href="sleep-debt-calculator.html">sleep debt calculator</a>.</p>
+    </div>
+
+    <div class="hx-block">
+      <h2 class="hx-block__title">Time asleep each night</h2>
+      <figure class="tl-chart hx-chart">
+        <svg id="hx-chart" viewBox="0 0 640 210" role="img" aria-labelledby="hx-chart-title"><title id="hx-chart-title">Time asleep each night</title></svg>
+        <figcaption class="tl-legend" aria-hidden="true">
+          <span><i class="tl-key tl-key--slept"></i>Asleep</span>
+          <span><i class="tl-key hx-key--long"></i>Longest</span>
+          <span><i class="tl-key hx-key--short"></i>Shortest</span>
+          <span><i class="tl-key tl-key--target"></i>Goal</span>
+        </figcaption>
+      </figure>
+      <p class="hx-text" id="hx-extremes"></p>
+    </div>
+
+    <div class="hx-block">
+      <h2 class="hx-block__title">Sources</h2>
+      <ul class="hx-sources" id="hx-sources"></ul>
+      <p class="tl-fine" id="hx-overlap"></p>
+    </div>
+
+    <p class="tl-fine" id="hx-skipped" hidden></p>
+    <div class="tl-actions"><button class="tl-btn" type="button" id="hx-again">Choose another file</button></div>
+    <p class="sr-only" id="hx-live" aria-live="polite"></p>
+  </div>
+</div>
+<script id="hx-core">
+/* pure:start - the reading and the counting, also run by scripts/site/test_tools.py and by the page's worker */
+var HealthExport = (function () {
+  'use strict';
+
+  var TYPE = 'HKCategoryTypeIdentifierSleepAnalysis';
+  var DAY = 86400000;
+  var ROLLOVER_HOUR = 18;                 // SleepNight.rolloverHour in the app
+  // HealthKit's raw values (SleepNight.Stage in the app).
+  var IN_BED = 0, UNSPECIFIED = 1, AWAKE = 2, CORE = 3, DEEP = 4, REM = 5;
+  var VALUES = {
+    HKCategoryValueSleepAnalysisInBed: IN_BED,
+    HKCategoryValueSleepAnalysisAsleepUnspecified: UNSPECIFIED,
+    HKCategoryValueSleepAnalysisAsleep: UNSPECIFIED,       // the value before iOS 16
+    HKCategoryValueSleepAnalysisAwake: AWAKE,
+    HKCategoryValueSleepAnalysisAsleepCore: CORE,
+    HKCategoryValueSleepAnalysisAsleepDeep: DEEP,
+    HKCategoryValueSleepAnalysisAsleepREM: REM
+  };
+  var HEAD_LIMIT = 1 << 20;     // a Health export names its root element in the first 1 MB of text
+  var CARRY_LIMIT = 1 << 16;    // no start tag is this long; a longer carry is not a record
+  var DEBT_DAYS = 14;
+  var DEBT_LIMITS = [5, 10, 15]; // the app's 14-night limits (the sleep debt calculator's)
+
+  function fail(code, detail) { var e = new Error(detail || code); e.code = code; e.ours = true; return e; }
+  function noop() {}
+
+  // ---------- XML: a start tag and its attributes ----------
+  function decodeEntities(s) {
+    if (s.indexOf('&') < 0) return s;
+    return s.replace(/&(#[xX][0-9a-fA-F]+|#[0-9]+|amp|lt|gt|quot|apos);/g, function (m, e) {
+      if (e === 'amp') return '&';
+      if (e === 'lt') return '<';
+      if (e === 'gt') return '>';
+      if (e === 'quot') return '"';
+      if (e === 'apos') return "'";
+      var code = e.charAt(1) === 'x' || e.charAt(1) === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      try { return String.fromCodePoint(code); } catch (x) { return m; }
+    });
+  }
+  function attributes(tag) {
+    var out = {}, re = /([A-Za-z_:][\w:.-]*)\s*=\s*(?:"([^"]*)"|'([^']*)')/g, m;
+    while ((m = re.exec(tag))) out[m[1]] = decodeEntities(m[2] !== undefined ? m[2] : m[3]);
+    return out;
+  }
+  // The index of the '>' that closes the tag that starts at `from`; a '>' inside a quoted value
+  // does not count. -1 when the tag is not complete yet.
+  function tagEnd(s, from) {
+    var q = 0;
+    for (var i = from + 1; i < s.length; i++) {
+      var c = s.charCodeAt(i);
+      if (q) { if (c === q) q = 0; }
+      else if (c === 34 || c === 39) q = c;
+      else if (c === 62) return i;
+    }
+    return -1;
+  }
+  function isRecordStart(s, at) {
+    return s.substr(at, 7) === '<Record' && /\s/.test(s.charAt(at + 7));
+  }
+
+  // ---------- Dates: "2026-11-29 23:41:12 -0500", on the clock where it was recorded ----------
+  var DATE_RE = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2}):(\d{2})(?:\.\d+)?\s*(?:([+-])(\d{2}):?(\d{2})|Z)?$/;
+  function parseDate(s) {
+    var m = DATE_RE.exec(String(s || '').trim());
+    if (!m) return null;
+    var off = m[7] ? (m[7] === '-' ? -1 : 1) * (Number(m[8]) * 60 + Number(m[9])) : 0;
+    var wall = Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]), Number(m[4]), Number(m[5]), Number(m[6]));
+    return { t: wall - off * 60000, off: off };
+  }
+  // The day a night is reported on (days since 1970-01-01, on the record's own clock):
+  // the day the time falls in, or the next day from 18:00 on.
+  function reportDay(d) {
+    var wall = d.t + d.off * 60000, day = Math.floor(wall / DAY);
+    return wall - day * DAY >= ROLLOVER_HOUR * 3600000 ? day + 1 : day;
+  }
+  function stageOf(value) {
+    return Object.prototype.hasOwnProperty.call(VALUES, value) ? VALUES[value] : null;
+  }
+
+  // ---------- The scanner: sleep records from a stream of text pieces ----------
+  // It never builds a document. A record cut across two pieces waits in `carry` for the rest.
+  function Scanner(onRecord) {
+    this.onRecord = onRecord;
+    this.carry = '';
+    this.head = '';
+    this.isHealth = false;
+    this.sleepRecords = 0;
+    this.skipped = 0;
+  }
+  Scanner.prototype.push = function (text) {
+    if (!this.isHealth) {
+      this.head += text;
+      if (this.head.indexOf('<HealthData') >= 0) { this.isHealth = true; this.head = ''; }
+      else if (this.head.length > HEAD_LIMIT) throw fail('not-export');
+    }
+    var buf = this.carry + text, pos = 0, keep = -1, i, s, e;
+    for (;;) {
+      i = buf.indexOf(TYPE, pos);
+      if (i < 0) break;
+      s = buf.lastIndexOf('<', i);
+      if (s < pos || !isRecordStart(buf, s)) { pos = i + TYPE.length; continue; }
+      e = tagEnd(buf, s);
+      if (e < 0) { keep = s; break; }
+      if (e < i) { pos = i + TYPE.length; continue; }
+      this.record(buf.slice(s, e + 1));
+      pos = e + 1;
+    }
+    if (keep < 0) {
+      var lt = buf.lastIndexOf('<');
+      keep = lt >= pos ? lt : buf.length;
+    }
+    this.carry = buf.length - keep > CARRY_LIMIT ? buf.slice(buf.length - TYPE.length) : buf.slice(keep);
+  };
+  Scanner.prototype.record = function (tag) {
+    var a = attributes(tag);
+    if (a.type !== TYPE) return;
+    this.sleepRecords++;
+    var stage = stageOf(a.value), start = parseDate(a.startDate), end = parseDate(a.endDate);
+    if (stage === null || !start || !end) { this.skipped++; return; }
+    this.onRecord({ source: a.sourceName || 'Unnamed source', stage: stage, start: start, end: end });
+  };
+  Scanner.prototype.end = function () {
+    if (!this.isHealth) throw fail('not-export');
+  };
+
+  // ---------- Nights (SleepNight.make in the app) ----------
+  function Nights() { this.days = Object.create(null); this.sources = []; this.index = Object.create(null); }
+  Nights.prototype.add = function (r) {
+    var src = this.index[r.source];
+    if (src === undefined) { src = this.index[r.source] = this.sources.length; this.sources.push(r.source); }
+    var day = reportDay(r.end);
+    (this.days[day] || (this.days[day] = [])).push([r.start.t, r.end.t, r.stage, src, r.start.off, r.end.off]);
+  };
+
+  // Overlapping and touching intervals merged, in time order.
+  function merge(list) {
+    if (!list.length) return [];
+    list.sort(function (a, b) { return a[0] - b[0]; });
+    var out = [], cur = [list[0][0], list[0][1]];
+    for (var i = 1; i < list.length; i++) {
+      var n = list[i];
+      if (n[0] <= cur[1]) { if (n[1] > cur[1]) cur[1] = n[1]; }
+      else { out.push(cur); cur = [n[0], n[1]]; }
+    }
+    out.push(cur);
+    return out;
+  }
+  function seconds(merged) {
+    var total = 0;
+    for (var i = 0; i < merged.length; i++) total += Math.floor((merged[i][1] - merged[i][0]) / 1000);
+    return total;
+  }
+
+  // One night from its samples ([start, end, stage, source, start offset, end offset]).
+  // In bed is not sleep; the asleep time is the union of core, deep, REM and asleep with no
+  // stage; a night with no asleep time is no night.
+  function makeNight(day, samples) {
+    var asleep = [], rem = [], deep = [], awake = [], inBed = false, staged = false;
+    var first = null, last = null, any = {}, asleepBy = {};
+    for (var k = 0; k < samples.length; k++) {
+      var x = samples[k];
+      if (!(x[1] > x[0])) continue;
+      any[x[3]] = 1;
+      var iv = [x[0], x[1]];
+      switch (x[2]) {
+        case IN_BED: inBed = true; continue;
+        case AWAKE: awake.push(iv); break;
+        case REM: rem.push(iv); asleep.push(iv); staged = true; break;
+        case DEEP: deep.push(iv); asleep.push(iv); staged = true; break;
+        case CORE: asleep.push(iv); staged = true; break;
+        default: asleep.push(iv);
+      }
+      if (x[2] !== AWAKE) { asleepBy[x[3]] = 1; if (!last || x[1] > last[1]) last = x; }
+      if (!first || x[0] < first[0]) first = x;
+    }
+    if (!asleep.length) return { day: day, night: false, inBed: inBed };
+    var aw = merge(awake);
+    return {
+      day: day, night: true,
+      asleep: seconds(merge(asleep)), rem: seconds(merge(rem)), deep: seconds(merge(deep)),
+      awake: seconds(aw), staged: staged,
+      // Minutes from midnight at the start of the report day, on each record's own clock.
+      bed: (first[0] + first[4] * 60000 - day * DAY) / 60000,
+      wake: (last[1] + last[5] * 60000 - day * DAY) / 60000,
+      sources: Object.keys(any).map(Number),
+      asleepSources: Object.keys(asleepBy).length
+    };
+  }
+
+  function finish(col, sc, meta) {
+    var days = Object.keys(col.days).map(Number).sort(function (a, b) { return a - b; });
+    var nights = [], inBedOnly = 0;
+    for (var i = 0; i < days.length; i++) {
+      var n = makeNight(days[i], col.days[days[i]]);
+      if (n.night) nights.push(n); else if (n.inBed) inBedOnly++;
+    }
+    return { nights: nights, sources: col.sources, sleepRecords: sc.sleepRecords, skipped: sc.skipped,
+             inBedOnly: inBedOnly, zip: !!meta.zip, entry: meta.entry || null };
+  }
+
+  // Text in, result out (the tests' way in; the page streams through analyze).
+  function fromText(pieces) {
+    var col = new Nights(), sc = new Scanner(function (r) { col.add(r); });
+    for (var i = 0; i < pieces.length; i++) sc.push(pieces[i]);
+    sc.end();
+    return finish(col, sc, {});
+  }
+
+  // ---------- The summary ----------
+  function mean(a) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i]; return a.length ? s / a.length : null; }
+  function sd(a) {
+    if (a.length < 2) return null;
+    var m = mean(a), s = 0;
+    for (var i = 0; i < a.length; i++) s += (a[i] - m) * (a[i] - m);
+    return Math.sqrt(s / a.length);
+  }
+  // Whole minutes in each stage (StageShares.minutes in the app): REM, deep and awake are
+  // their merged times; core is the rest of the time asleep, asleep with no stage included.
+  function stageMinutes(n) {
+    var asleep = Math.floor(n.asleep / 60);
+    var rem = Math.min(Math.floor(n.rem / 60), asleep);
+    var deep = Math.min(Math.floor(n.deep / 60), asleep - rem);
+    return { rem: rem, core: asleep - rem - deep, deep: deep, awake: Math.floor(n.awake / 60) };
+  }
+  // Whole percents that add up to 100, by the largest remainder (ties: REM, core, deep).
+  function percents(parts) {
+    var keys = ['rem', 'core', 'deep'], total = 0, out = {}, rest = [], used = 0;
+    keys.forEach(function (k) { total += parts[k]; });
+    if (!total) return null;
+    keys.forEach(function (k, idx) {
+      var exact = parts[k] * 100 / total, f = Math.floor(exact);
+      out[k] = f; used += f; rest.push({ k: k, r: exact - f, idx: idx });
+    });
+    rest.sort(function (a, b) { return a.r !== b.r ? b.r - a.r : a.idx - b.idx; });
+    for (var i = 0; i < 100 - used; i++) out[rest[i].k]++;
+    return out;
+  }
+  // The sleep debt calculator's rule (SleepDebt.total): the goal minus the sleep, night by
+  // night, added up; a long night takes some away; a night at 0 h has no record and is left out.
+  function debtTotal(target, nights) {
+    var debt = 0, counted = 0;
+    for (var i = 0; i < nights.length; i++) {
+      if (nights[i] > 0) { debt += target - nights[i]; counted++; }
+    }
+    return { debt: debt, counted: counted };
+  }
+  function debtLevel(debt, counted) {
+    if (!counted) return 'none';
+    if (debt < 0) return 'surplus';
+    if (debt < DEBT_LIMITS[0]) return 'ontrack';
+    if (debt < DEBT_LIMITS[1]) return 'moderate';
+    if (debt < DEBT_LIMITS[2]) return 'high';
+    return 'critical';
+  }
+
+  // The numbers on the page for the nights of the last `days` days of the export (0: all).
+  function summary(nights, days, goal) {
+    if (!nights.length) return null;
+    var lastDay = nights[nights.length - 1].day;
+    var from = days ? lastDay - days + 1 : nights[0].day;
+    var win = nights.filter(function (n) { return n.day >= from; });
+    var mins = win.map(function (n) { return Math.floor(n.asleep / 60); });
+    var bed = win.map(function (n) { return n.bed; }), wake = win.map(function (n) { return n.wake; });
+
+    var staged = win.filter(function (n) { return n.staged; });
+    var parts = { rem: 0, core: 0, deep: 0 }, awake = 0;
+    staged.forEach(function (n) {
+      var m = stageMinutes(n);
+      parts.rem += m.rem; parts.core += m.core; parts.deep += m.deep; awake += m.awake;
+    });
+
+    var debtFrom = lastDay - DEBT_DAYS + 1;
+    var debtHours = nights.filter(function (n) { return n.day >= debtFrom; })
+                          .map(function (n) { return Math.floor(n.asleep / 60) / 60; });
+    var debt = debtTotal(goal, debtHours);
+
+    var longest = null, shortest = null;
+    win.forEach(function (n, k) {
+      if (!longest || mins[k] >= longest.minutes) longest = { day: n.day, minutes: mins[k] };
+      if (!shortest || mins[k] <= shortest.minutes) shortest = { day: n.day, minutes: mins[k] };
+    });
+
+    var counts = {};
+    win.forEach(function (n) { n.sources.forEach(function (s) { counts[s] = (counts[s] || 0) + 1; }); });
+    var sources = Object.keys(counts).map(function (s) { return { source: Number(s), nights: counts[s] }; })
+      .sort(function (a, b) { return b.nights - a.nights || a.source - b.source; });
+
+    return {
+      from: from, to: lastDay, days: lastDay - from + 1, nights: win.length,
+      avgMinutes: Math.round(mean(mins)),
+      bed: mean(bed), wake: mean(wake), bedSpread: win.length >= 2 ? Math.round(sd(bed)) : null,
+      stagedNights: staged.length, shares: staged.length ? percents(parts) : null,
+      awakeMinutes: staged.length ? Math.round(awake / staged.length) : null,
+      debt: { goal: goal, from: debtFrom, to: lastDay, hours: debt.debt, counted: debt.counted,
+              level: debtLevel(debt.debt, debt.counted) },
+      longest: longest, shortest: shortest,
+      perNight: win.map(function (n, k) { return { day: n.day, minutes: mins[k] }; }),
+      sources: sources,
+      overlapNights: win.filter(function (n) { return n.asleepSources > 1; }).length
+    };
+  }
+
+  // ---------- Words and numbers ----------
+  function hm(minutes) {
+    var m = Math.round(Math.abs(minutes));
+    return { h: Math.floor(m / 60), m: m % 60 };
+  }
+  function hmText(minutes) {
+    var t = hm(minutes);
+    if (t.m === 0) return t.h + ' h';
+    if (t.h === 0) return t.m + ' min';
+    return t.h + ' h ' + t.m + ' min';
+  }
+  // A clock time from minutes after (or before) midnight.
+  function clock(minutes, locale) {
+    var m = ((Math.round(minutes) % 1440) + 1440) % 1440;
+    return new Date(2000, 0, 1, Math.floor(m / 60), m % 60).toLocaleTimeString(locale, { hour: 'numeric', minute: '2-digit' });
+  }
+  function dayText(day, locale, withYear) {
+    var o = { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' };
+    if (withYear) o.year = 'numeric';
+    return new Date(day * DAY).toLocaleDateString(locale, o);
+  }
+
+  // ---------- Zip: the central directory, read from the end of the file ----------
+  function u16(b, o) { return b[o] | b[o + 1] << 8; }
+  function u32(b, o) { return (b[o] | b[o + 1] << 8 | b[o + 2] << 16) + b[o + 3] * 16777216; }
+  function u64(b, o) { return u32(b, o) + u32(b, o + 4) * 4294967296; }
+
+  // The end of central directory record in the last bytes of the file (`tail` starts at `tailStart`).
+  function findEnd(tail, tailStart) {
+    for (var i = tail.length - 22; i >= 0; i--) {
+      if (u32(tail, i) !== 0x06054b50) continue;
+      var r = { count: u16(tail, i + 10), size: u32(tail, i + 12), offset: u32(tail, i + 16), zip64At: null };
+      if (i >= 20 && u32(tail, i - 20) === 0x07064b50) r.zip64At = u64(tail, i - 20 + 8);
+      else if (r.count === 0xffff || r.size === 0xffffffff || r.offset === 0xffffffff) throw fail('not-export', 'zip64 locator missing');
+      return r;
+    }
+    return null;
+  }
+  function readZip64End(b) {
+    if (b.length < 56 || u32(b, 0) !== 0x06064b50) throw fail('not-export', 'no zip64 end record');
+    return { count: u64(b, 32), size: u64(b, 40), offset: u64(b, 48) };
+  }
+  function readDirectory(b) {
+    var out = [], p = 0, dec = new TextDecoder('utf-8');
+    while (p + 46 <= b.length && u32(b, p) === 0x02014b50) {
+      var method = u16(b, p + 10), csize = u32(b, p + 20), usize = u32(b, p + 24);
+      var nlen = u16(b, p + 28), xlen = u16(b, p + 30), clen = u16(b, p + 32), local = u32(b, p + 42);
+      var name = dec.decode(b.subarray(p + 46, p + 46 + nlen));
+      for (var x = p + 46 + nlen, xe = x + xlen; x + 4 <= xe;) {
+        var id = u16(b, x), sz = u16(b, x + 2), q = x + 4;
+        if (id === 1) {   // the zip64 sizes and offset, in this order, for the fields that are full
+          if (usize === 0xffffffff) { usize = u64(b, q); q += 8; }
+          if (csize === 0xffffffff) { csize = u64(b, q); q += 8; }
+          if (local === 0xffffffff) { local = u64(b, q); q += 8; }
+        }
+        x += 4 + sz;
+      }
+      out.push({ name: name, method: method, csize: csize, usize: usize, local: local });
+      p += 46 + nlen + xlen + clen;
+    }
+    return out;
+  }
+  // export.xml in any folder; else (a localised name) the largest .xml that is not export_cda.xml.
+  function pickEntry(entries) {
+    var xml = entries.filter(function (e) {
+      var base = e.name.split('/').pop();
+      return /\.xml$/i.test(base) && !/^export_cda\.xml$/i.test(base) && base.charAt(0) !== '.' && !/(^|\/)__MACOSX\//.test(e.name);
+    });
+    var exact = xml.filter(function (e) { return /^export\.xml$/i.test(e.name.split('/').pop()); });
+    var pool = exact.length ? exact : xml, best = null;
+    pool.forEach(function (e) { if (!best || e.usize > best.usize) best = e; });
+    return best;
+  }
+  function bytes(blob, a, b) {
+    return blob.slice(a, b).arrayBuffer().then(function (x) { return new Uint8Array(x); });
+  }
+  async function openZip(file) {
+    var size = file.size, tailStart = Math.max(0, size - (65535 + 22 + 20));
+    var end = findEnd(await bytes(file, tailStart, size), tailStart);
+    if (!end) throw fail('not-export', 'no end of central directory');
+    if (end.zip64At !== null) {
+      var z = readZip64End(await bytes(file, end.zip64At, end.zip64At + 56));
+      end.count = z.count; end.size = z.size; end.offset = z.offset;
+    }
+    var entry = pickEntry(readDirectory(await bytes(file, end.offset, end.offset + end.size)));
+    if (!entry) throw fail('not-export', 'no .xml file in the zip');
+    if (entry.method !== 0 && entry.method !== 8) throw fail('not-export', 'compression method ' + entry.method);
+    var lh = await bytes(file, entry.local, entry.local + 30);
+    if (lh.length < 30 || u32(lh, 0) !== 0x04034b50) throw fail('damaged', 'no local header');
+    var start = entry.local + 30 + u16(lh, 26) + u16(lh, 28);
+    return { entry: entry, start: start, end: start + entry.csize };
+  }
+
+  // ---------- The whole run: a File or Blob in, the nights out ----------
+  async function analyze(file, progress, opts) {
+    progress = progress || noop;
+    var canUnzip = typeof DecompressionStream === 'function' && !(opts && opts.unzip === false);
+    var head = await bytes(file, 0, 4), isZip = head.length === 4 && u32(head, 0) === 0x04034b50;
+    var from = 0, to = file.size, method = 0, entry = null;
+    if (isZip) {
+      if (!canUnzip) throw fail('no-unzip');
+      var z = await openZip(file);
+      from = z.start; to = z.end; method = z.entry.method; entry = z.entry.name;
+    }
+    var total = Math.max(1, to - from), read = 0;
+    var col = new Nights(), sc = new Scanner(function (r) { col.add(r); });
+    var stream = file.slice(from, to).stream().pipeThrough(new TransformStream({
+      transform: function (chunk, c) { read += chunk.byteLength; c.enqueue(chunk); }
+    }));
+    if (method === 8) stream = stream.pipeThrough(new DecompressionStream('deflate-raw'));
+    var reader = stream.getReader(), dec = new TextDecoder('utf-8');
+    try {
+      for (;;) {
+        var r = await reader.read();
+        if (r.done) break;
+        sc.push(dec.decode(r.value, { stream: true }));
+        progress(read / total, sc.sleepRecords);
+      }
+      sc.push(dec.decode());
+    } catch (e) {
+      reader.cancel().catch(noop);
+      if (e && e.ours) throw e;
+      throw fail('damaged', String(e && e.message || e));
+    }
+    sc.end();
+    progress(1, sc.sleepRecords);
+    return finish(col, sc, { zip: isZip, entry: entry });
+  }
+
+  // The page's worker: one file in, progress and the result out.
+  function serveWorker(scope) {
+    scope.onmessage = function (e) {
+      var t0 = Date.now(), last = 0;
+      analyze(e.data.file, function (f, n) {
+        var now = Date.now();
+        if (now - last >= 100) { last = now; scope.postMessage({ type: 'progress', f: f, records: n }); }
+      }, { unzip: e.data.unzip }).then(function (res) {
+        res.ms = Date.now() - t0;
+        scope.postMessage({ type: 'done', result: res });
+      }, function (err) {
+        scope.postMessage({ type: 'error', code: err && err.ours ? err.code : 'damaged', detail: String(err && err.message || err) });
+      });
+    };
+  }
+
+  return {
+    TYPE: TYPE, DAY: DAY, DEBT_DAYS: DEBT_DAYS,
+    decodeEntities: decodeEntities, attributes: attributes, tagEnd: tagEnd, parseDate: parseDate,
+    reportDay: reportDay, stageOf: stageOf, Scanner: Scanner, Nights: Nights, merge: merge,
+    makeNight: makeNight, fromText: fromText, stageMinutes: stageMinutes, percents: percents,
+    debtTotal: debtTotal, debtLevel: debtLevel, summary: summary, hm: hm, hmText: hmText,
+    clock: clock, dayText: dayText, findEnd: findEnd, readZip64End: readZip64End,
+    readDirectory: readDirectory, pickEntry: pickEntry, openZip: openZip, analyze: analyze,
+    serveWorker: serveWorker
+  };
+})();
+/* pure:end */
+</script>
+<script>
+(function () {
+  'use strict';
+  var root = document.getElementById('hx');
+  if (!root || !document.querySelector) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var panes = { pick: $('hx-pick'), progress: $('hx-progress'), message: $('hx-message'), result: $('hx-result') };
+  var WORDS = { none: 'No nights', surplus: 'Surplus', ontrack: 'On track', moderate: 'Moderate', high: 'High', critical: 'Critical' };
+  var COLORS = { none: 'var(--silver-500)', surplus: 'var(--mint)', ontrack: 'var(--green)', moderate: 'var(--yellow)', high: 'var(--orange)', critical: 'var(--rose)' };
+  var MESSAGES = {
+    'no-sleep': ['No sleep data', 'This export has no sleep data. Sleep tracking needs an Apple Watch worn at night, or another app that writes sleep to Apple Health.'],
+    'in-bed': ['Only time in bed', 'This export has time in bed but no time asleep, and time in bed is not sleep, so there are no nights to count. An iPhone on its own records time in bed. Sleep tracking needs an Apple Watch worn at night, or another app that writes sleep to Apple Health.'],
+    'not-export': ['This is not a Health export', 'Choose the export.zip that the Health app makes, or the export.xml inside it. How to make one is under this box.'],
+    'no-unzip': ['This browser cannot unzip the file', 'Unzip export.zip first (open it on a Mac, a PC or in the Files app), then drop the export.xml from the apple_health_export folder.'],
+    'damaged': ['The file could not be read to the end', 'It may be damaged or not fully copied. Make a new export in the Health app and try again.'],
+    'crash': ['The browser stopped reading the file', 'It may have run out of memory. Close other tabs and try again, or try a computer.'],
+    'cancelled': ['Stopped', 'Nothing was kept. Choose the file again to start over.'],
+    'old': ['This browser is too old for this tool', 'Open this page in a current version of Safari, Chrome, Edge or Firefox.']
+  };
+
+  var supported = typeof HealthExport !== 'undefined' && window.Worker && window.Blob && window.URL && URL.createObjectURL &&
+    window.TextDecoder && window.ReadableStream && window.TransformStream && Blob.prototype.stream;
+  var workerUrl = null, worker = null, data = null, fileName = '';
+  var view = { days: 30, goal: 8 };
+
+  // Fetch every picture of the page now, while it loads, so nothing is fetched after a file is chosen.
+  Array.prototype.forEach.call(document.querySelectorAll('img[loading="lazy"]'), function (img) { img.loading = 'eager'; });
+
+  function show(name) {
+    Object.keys(panes).forEach(function (k) { panes[k].hidden = k !== name; });
+    root.setAttribute('data-state', name);
+  }
+  function message(code) {
+    var m = MESSAGES[code] || MESSAGES.damaged;
+    $('hx-msg-title').textContent = m[0];
+    $('hx-msg-text').textContent = m[1];
+    show('message');
+    $('hx-msg-again').focus();
+  }
+  function stop() {
+    if (worker) { worker.terminate(); worker = null; }
+  }
+  function nf(n) { try { return n.toLocaleString(); } catch (e) { return String(n); } }
+  function sizeText(bytes) {
+    if (bytes >= 1e9) return (bytes / 1e9).toFixed(1) + ' GB';
+    if (bytes >= 1e6) return Math.round(bytes / 1e6) + ' MB';
+    return Math.max(1, Math.round(bytes / 1e3)) + ' KB';
+  }
+
+  function start(file) {
+    if (!file) return;
+    stop();
+    if (!supported) { message('old'); return; }
+    if (!workerUrl) {
+      var src = $('hx-core').textContent + '\nHealthExport.serveWorker(self);\n';
+      workerUrl = URL.createObjectURL(new Blob([src], { type: 'text/javascript' }));
+    }
+    try { worker = new Worker(workerUrl); } catch (e) { message('old'); return; }
+    fileName = file.name || 'the file';
+    data = null;
+    $('hx-progress-label').textContent = 'Reading ' + fileName + ' (' + sizeText(file.size) + ')';
+    setProgress(0, 0);
+    show('progress');
+    $('hx-cancel').focus();
+    worker.onmessage = function (e) {
+      var d = e.data;
+      if (d.type === 'progress') setProgress(d.f, d.records);
+      else if (d.type === 'error') { stop(); message(d.code); }
+      else if (d.type === 'done') { stop(); done(d.result); }
+    };
+    worker.onerror = function (e) { e.preventDefault(); stop(); message('crash'); };
+    worker.postMessage({ file: file, unzip: typeof DecompressionStream === 'function' });
+  }
+  function setProgress(f, records) {
+    var pct = Math.min(100, Math.floor(f * 100));
+    $('hx-pct').innerHTML = pct + '<small>%</small>';
+    $('hx-bar').style.width = (f * 100).toFixed(2) + '%';
+    $('hx-progress-note').textContent = (records ? nf(records) + ' sleep records so far. ' : '') + 'A large export takes a minute or two.';
+  }
+
+  function done(res) {
+    if (!res.nights.length) { message(res.inBedOnly ? 'in-bed' : 'no-sleep'); return; }
+    data = res;
+    show('result');
+    render();
+    $('hx-live').textContent = 'Done. ' + res.nights.length + ' nights found.';
+    root.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+
+  function bigHM(minutes) {
+    var t = HealthExport.hm(minutes);
+    return (t.h || !t.m ? t.h + '<small>h</small>' : '') + (t.m ? (t.h ? ' ' : '') + t.m + '<small>m</small>' : '');
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
+  }
+  function nightsWord(n) { return n === 1 ? '1 night' : nf(n) + ' nights'; }
+  function day(d, y) { return HealthExport.dayText(d, undefined, y); }
+
+  function render() {
+    var s = HealthExport.summary(data.nights, view.days, view.goal);
+    $('hx-avg').innerHTML = bigHM(s.avgMinutes);
+    $('hx-range').textContent = view.days
+      ? nightsWord(s.nights) + ' with sleep data in the ' + view.days + ' days to ' + day(s.to, true) + ', the last night in this export.'
+      : nightsWord(s.nights) + ' with sleep data, ' + day(s.from, true) + ' to ' + day(s.to, true) + '.';
+
+    $('hx-bed').textContent = HealthExport.clock(s.bed);
+    $('hx-wake').textContent = HealthExport.clock(s.wake);
+    $('hx-spread').textContent = s.bedSpread === null ? '-' : HealthExport.hmText(s.bedSpread);
+    $('hx-awake').textContent = s.awakeMinutes === null ? '-' : HealthExport.hmText(s.awakeMinutes);
+    $('hx-awake-note').textContent = s.awakeMinutes === null ? 'no stage data' : 'average';
+
+    if (s.shares) {
+      var rows = [['deep', 'Deep'], ['core', 'Core'], ['rem', 'REM']];
+      var bar = rows.map(function (r) { return '<span class="hx-stage hx-stage--' + r[0] + '" style="flex-grow:' + s.shares[r[0]] + '"></span>'; }).join('');
+      var keys = rows.map(function (r) {
+        return '<li><i class="hx-stage-key hx-stage--' + r[0] + '"></i><span class="hx-stage__name">' + r[1] + '</span><span class="hx-stage__pct numeral">' + s.shares[r[0]] + '<small>%</small></span></li>';
+      }).join('');
+      $('hx-stages').innerHTML = '<div class="hx-stagebar" aria-hidden="true">' + bar + '</div><ul class="hx-stagekeys">' + keys + '</ul>' +
+        '<p class="tl-fine">Shares of the time asleep, from ' + nightsWord(s.stagedNights) + ' with stage data' +
+        (s.stagedNights < s.nights ? ' (' + (s.nights - s.stagedNights) + ' without)' : '') + '.</p>';
+    } else {
+      $('hx-stages').innerHTML = '<p class="hx-text">No stage data. These nights were recorded without core, deep and REM.</p>';
+    }
+
+    var d = s.debt, surplus = d.level === 'surplus';
+    root.style.setProperty('--lv', COLORS[d.level]);
+    $('hx-debt-kind').textContent = (surplus ? 'Sleep surplus' : 'Sleep debt') + ' · last 14 nights';
+    $('hx-debt').innerHTML = d.counted ? bigHM(Math.abs(d.hours) * 60) : '-';
+    $('hx-debt-word').textContent = WORDS[d.level];
+    $('hx-debt-text').textContent = !d.counted
+      ? 'No nights with sleep data in the 14 days to ' + day(d.to) + '.'
+      : 'Against a goal of ' + HealthExport.hmText(view.goal * 60) + ' a night, over ' + nightsWord(d.counted) + ' with sleep data in the 14 days to ' + day(d.to) +
+        '. A short night adds to the debt and a long night takes some away. ' +
+        (surplus ? 'These nights add up to more sleep than the goal, so there is no debt.' : '');
+
+    $('hx-chart').innerHTML = chart(s);
+    $('hx-extremes').textContent = s.nights > 1
+      ? 'Longest night: ' + day(s.longest.day) + ', ' + HealthExport.hmText(s.longest.minutes) + '. Shortest night: ' + day(s.shortest.day) + ', ' + HealthExport.hmText(s.shortest.minutes) + '.'
+      : 'One night: ' + day(s.longest.day) + ', ' + HealthExport.hmText(s.longest.minutes) + '.';
+
+    $('hx-sources').innerHTML = s.sources.map(function (r) {
+      return '<li><span class="hx-sources__name">' + esc(data.sources[r.source]) + '</span><span class="hx-sources__n">' + nightsWord(r.nights) + '</span></li>';
+    }).join('');
+    $('hx-overlap').textContent = s.overlapNights
+      ? 'On ' + nightsWord(s.overlapNights) + ' more than one source recorded sleep. Time that two sources both recorded is counted one time.'
+      : 'No night has sleep from more than one source.';
+
+    var skip = $('hx-skipped');
+    skip.hidden = !data.skipped;
+    skip.textContent = data.skipped ? nf(data.skipped) + ' sleep records had a value or a date that this page cannot read, so they are left out.' : '';
+  }
+
+  // The chart is drawn at its real width, so its text keeps one size from a phone to a desktop.
+  function chart(s) {
+    var svg = $('hx-chart'), W = Math.max(260, Math.round(svg.getBoundingClientRect().width) || 640), H = 210;
+    var x0 = 38, x1 = W - 4, top = 12, base = 172, ymax = 12;
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    var y = function (h) { return base - (base - top) * Math.min(h, ymax) / ymax; };
+    var n = s.days, step = (x1 - x0) / n, bw = Math.max(1, Math.min(14, step * 0.66));
+    var out = '<title id="hx-chart-title">Time asleep each night, ' + day(s.from) + ' to ' + day(s.to) + ', with the goal of ' + HealthExport.hmText(view.goal * 60) + '</title>';
+    [0, 4, 8, 12].forEach(function (h) {
+      out += '<line class="tl-grid-line" x1="' + x0 + '" x2="' + x1 + '" y1="' + y(h) + '" y2="' + y(h) + '"/>';
+      out += '<text class="tl-axis" x="' + (x0 - 8) + '" y="' + (y(h) + 4) + '" text-anchor="end">' + h + ' h</text>';
+    });
+    s.perNight.forEach(function (p) {
+      var cx = x0 + step * (p.day - s.from + 0.5), h = p.minutes / 60;
+      var cls = 'tl-bar';
+      if (s.nights > 1 && p.day === s.longest.day) cls += ' hx-bar--long';
+      else if (s.nights > 1 && p.day === s.shortest.day) cls += ' hx-bar--short';
+      out += '<rect class="' + cls + '" x="' + (cx - bw / 2).toFixed(2) + '" y="' + y(h).toFixed(1) + '" width="' + bw.toFixed(2) + '" height="' + (base - y(h)).toFixed(1) + '" rx="' + Math.min(3, bw / 2).toFixed(1) + '"/>';
+    });
+    out += '<line class="tl-target" x1="' + x0 + '" x2="' + x1 + '" y1="' + y(view.goal).toFixed(1) + '" y2="' + y(view.goal).toFixed(1) + '"/>';
+    out += '<line class="tl-baseline" x1="' + x0 + '" x2="' + x1 + '" y1="' + base + '" y2="' + base + '"/>';
+    out += '<text class="tl-axis" x="' + x0 + '" y="' + (base + 24) + '" text-anchor="start">' + esc(day(s.from)) + '</text>';
+    out += '<text class="tl-axis" x="' + x1 + '" y="' + (base + 24) + '" text-anchor="end">' + esc(day(s.to)) + '</text>';
+    return out;
+  }
+
+  // ---------- Input ----------
+  var input = $('hx-file'), drop = $('hx-drop');
+  input.addEventListener('change', function () { if (input.files && input.files[0]) start(input.files[0]); input.value = ''; });
+  // A file dropped anywhere on the page is read here, never opened by the browser.
+  ['dragover', 'drop'].forEach(function (t) { window.addEventListener(t, function (e) { e.preventDefault(); }); });
+  var depth = 0;
+  drop.addEventListener('dragenter', function () { depth++; drop.classList.add('is-over'); });
+  drop.addEventListener('dragleave', function () { if (--depth <= 0) { depth = 0; drop.classList.remove('is-over'); } });
+  drop.addEventListener('drop', function (e) {
+    depth = 0; drop.classList.remove('is-over');
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    if (f) start(f);
+  });
+  $('hx-cancel').addEventListener('click', function () { stop(); message('cancelled'); });
+  function again() { stop(); data = null; show('pick'); input.focus(); }
+  $('hx-again').addEventListener('click', again);
+  $('hx-msg-again').addEventListener('click', again);
+  root.querySelectorAll('input[name="hx-days"]').forEach(function (r) {
+    r.addEventListener('change', function () { if (r.checked && data) { view.days = Number(r.value); render(); } });
+  });
+  $('hx-goal').addEventListener('change', function () { view.goal = Number($('hx-goal').value); if (data) render(); });
+  var lastWidth = 0, resizeTimer = 0;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () {
+      var w = Math.round($('hx-chart').getBoundingClientRect().width);
+      if (data && !panes.result.hidden && w !== lastWidth) { lastWidth = w; $('hx-chart').innerHTML = chart(HealthExport.summary(data.nights, view.days, view.goal)); }
+    }, 150);
+  });
+
+  show('pick');
+  if (!supported) message('old');
+})();
+</script>
+    </section>
+    <div class="guide guide--solo">
+      <div class="guide__main">
+        <article class="prose plate">
+<h2 id="how-to-export-your-health-data">How to export your Health data</h2>
+<ol>
+<li>On your iPhone, open the Health app.</li>
+<li>Tap your profile picture at the top right.</li>
+<li>Tap <strong>Export All Health Data</strong>, then <strong>Export</strong>. With years of data this takes a few minutes.</li>
+<li>Send the file to your computer with AirDrop, or save it to Files and open this page on the iPhone.</li>
+<li>Drop <code>export.zip</code> on the box above, or choose it with the button.</li>
+</ol>
+<p>The file is often large: a few hundred megabytes, or more than a gigabyte with years of data.
+The page reads it a piece at a time, so it does not need to fit in memory.
+If your browser cannot unzip it, unzip it first and drop the <code>export.xml</code> from the <code>apple_health_export</code> folder.</p>
+<h2 id="your-file-stays-on-this-device">Your file stays on this device</h2>
+<p>The page reads the file inside your browser.
+There is no upload, no account and no server that sees it, and the page has no analytics and no third-party scripts.
+To check this yourself: load this page, turn on airplane mode, then drop the file.
+It works the same.</p>
+<h2 id="how-this-is-counted">How this is counted</h2>
+<p>These are the night rules of the Sleep Stats app, with one difference: the app reads every record on the iPhone's own clock, and this page on the clock where the record was made.</p>
+<ul>
+<li><strong>Nights run from 6 PM to 6 PM.</strong> A sleep record belongs to the night in which it ends, and a night is named by the day it ends on. A nap that ends at 5 PM counts toward the night before it; one that ends at 7 PM counts toward the night ahead.</li>
+<li><strong>The clock is the one where the record was made.</strong> Each record in the export carries its own time zone, so a week abroad keeps its bedtimes in local time.</li>
+<li><strong>Time in bed is not sleep.</strong> Only time asleep counts: core, deep, REM, and asleep with no stage.</li>
+<li><strong>Overlaps count one time.</strong> When a watch and an app both record the same minutes, those minutes count once.</li>
+<li><strong>A night needs time asleep.</strong> A night with only time in bed, or only time awake, is not a night here.</li>
+</ul>
+<p>The numbers on the page:</p>
+<ul>
+<li><strong>Time asleep</strong> is the average over the nights found in the last 30 days of the export, the last 90 days, or all of it. The days end with the last night in the file, not with today.</li>
+<li><strong>Bedtime</strong> is the start of the first asleep or awake record of a night. <strong>Wake time</strong> is the end of the last asleep record. Both are averages, and the bedtime spread is their standard deviation: how far a typical bedtime sits from the average one.</li>
+<li><strong>Stages</strong> are shares of the time asleep, not of the time in bed. Asleep with no stage counts as core, as in the app. Only nights that have stage data count here, and the same goes for the time awake in the night.</li>
+<li><strong>Sleep debt</strong> uses the rule of the <a href="sleep-debt-calculator.html">sleep debt calculator</a>: over the 14 days that end with the last night in the file, the goal minus the time asleep, night by night, added up. A long night takes some debt away, and a day with no sleep data is left out.</li>
+</ul>
+<h2 id="questions">Questions</h2>
+<h3 id="is-my-file-uploaded">Is my file uploaded?</h3>
+<p>No. The page has no server to send it to. Your browser reads the file on your device and shows the result on this page. When you close the page, the result is gone.</p>
+<h3 id="why-are-my-numbers-not-the-same-as-in-the-health-app">Why are my numbers not the same as in the Health app?</h3>
+<p>The Health app and this page can draw the line between two nights in different places, and they can count time that two sources both recorded in different ways. This page uses the rules above, which follow the night rules of the Sleep Stats app. The records are the same; only the counting differs.</p>
+<h3 id="what-do-core-deep-and-rem-mean">What do core, deep and REM mean?</h3>
+<p>They are the stages of sleep that Apple Watch estimates. Core stands for the lighter stages N1 and N2, deep is stage N3 (slow-wave sleep), and REM is the stage in which most dreaming happens. Stage minutes from a watch are estimates, not a sleep lab's count. The guides on <a href="../guides/how-much-deep-sleep.html">deep sleep</a>, <a href="../guides/how-much-rem-sleep.html">REM sleep</a> and <a href="../guides/apple-watch-sleep-tracking-accuracy.html">how accurate Apple Watch sleep tracking is</a> explain more.</p>
+<h3 id="why-does-it-say-no-stage-data">Why does it say "No stage data"?</h3>
+<p>Stages come from Apple Watch with watchOS 9 or later. Older records, and many other apps, write sleep with no stage. Those nights still count for the time asleep, the bedtimes and the debt.</p>
+<h2 id="let-the-app-count-it-for-you">Let the app count it for you</h2>
+<p>Sleep Stats reads the same sleep records from Apple Health on your iPhone, with the same night rules, so there is no file to export.
+It turns each night into a sleep score, stages, recovery and sleep debt, and sets a bedtime for tonight.
+All of its math runs on the iPhone too, with no account.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf" rel="noopener">Apple (2025). Estimating sleep stages from Apple Watch (updated October 2025).</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/">Guides</a>
+        <a href="../tools/" aria-current="page">Tools</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>

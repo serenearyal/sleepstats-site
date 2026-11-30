@@ -45,6 +45,7 @@ Facts:
 
 ## Tools
 
+- [Apple Health export sleep analyzer](https://sleepstats.app/tools/apple-health-sleep-analyzer): Drop the export from the iPhone Health app and see your sleep - time asleep, bedtimes, stages, sleep debt and sources. It runs in your browser; the file never leaves your device.
 - [Sleep debt calculator](https://sleepstats.app/tools/sleep-debt-calculator): Add up your sleep debt over the last 7 or 14 nights against your own sleep target. See how high it is and a realistic plan to pay it back. Free, private.
 - [Bedtime calculator: when to go to sleep](https://sleepstats.app/tools/bedtime-calculator): Find your bedtime from your wake-up time, the hours of sleep you want and the time you take to fall asleep. Honest math, no 90-minute cycle promises.
 
