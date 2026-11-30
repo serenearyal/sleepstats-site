@@ -33,6 +33,11 @@ Facts:
 - [What is a good sleeping heart rate?](https://sleepstats.app/guides/good-sleeping-heart-rate): Typical sleeping heart rates from data on 92,457 adults, why people differ so much, the dip during sleep, and what can raise your heart rate for a night.
 - [How accurate is Apple Watch sleep tracking?](https://sleepstats.app/guides/apple-watch-sleep-tracking-accuracy): What lab studies against polysomnography show about Apple Watch sleep tracking: strong on sleep time, weaker on quiet wake and deep sleep, and how to read it.
 
+## Tools
+
+- [Sleep debt calculator](https://sleepstats.app/tools/sleep-debt-calculator): Add up your sleep debt over the last 7 or 14 nights against your own sleep target. See how high it is and a realistic plan to pay it back. Free, private.
+- [Bedtime calculator: when to go to sleep](https://sleepstats.app/tools/bedtime-calculator): Find your bedtime from your wake-up time, the hours of sleep you want and the time you take to fall asleep. Honest math, no 90-minute cycle promises.
+
 ## Optional
 
 - [Cancel your WHOOP](https://sleepstats.app/cancel-whoop): a calculator of what a WHOOP membership costs over time

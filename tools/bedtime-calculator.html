@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>Bedtime calculator: when to go to sleep - Sleep Stats</title>
+<meta name="description" content="Find your bedtime from your wake-up time, the hours of sleep you want and the time you take to fall asleep. Honest math, no 90-minute cycle promises." />
+<link rel="canonical" href="https://sleepstats.app/tools/bedtime-calculator" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/tools/bedtime-calculator" />
+<meta property="og:title" content="Bedtime calculator: when to go to sleep - Sleep Stats" />
+<meta property="og:description" content="Find your bedtime from your wake-up time, the hours of sleep you want and the time you take to fall asleep. Honest math, no 90-minute cycle promises." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Bedtime calculator: when to go to sleep - Sleep Stats" />
+<meta name="twitter:description" content="Find your bedtime from your wake-up time, the hours of sleep you want and the time you take to fall asleep. Honest math, no 90-minute cycle promises." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Bedtime calculator: when to go to sleep",
+      "description": "Find your bedtime from your wake-up time, the hours of sleep you want and the time you take to fall asleep. Honest math, no 90-minute cycle promises.",
+      "url": "https://sleepstats.app/tools/bedtime-calculator",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://sleepstats.app/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bedtime calculator: when to go to sleep",
+          "item": "https://sleepstats.app/tools/bedtime-calculator"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/">Guides</a></li>
+      <li><a href="../tools/" aria-current="page">Tools</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All tools</a>
+      <p class="label">Free tool</p>
+      <h1 class="display">Bedtime calculator: when to go to sleep</h1>
+      <p class="lede">Start from the time you must wake up, go back by the hours of sleep you want, then go back by the time you need to fall asleep.
+For 8 hours of sleep, a 7:00 AM alarm and 15 minutes to fall asleep, that is 10:45 PM.
+Adults are advised to sleep 7 hours or more on a regular basis.</p>
+      <div class="meta">
+        <span>Published &middot; November 29, 2026</span>
+        <a href="#sources">4 sources</a>
+      </div>
+    </header>
+
+    <section class="tool raised" aria-label="Bedtime calculator: when to go to sleep">
+<div class="tl tl-bed" id="bt">
+  <noscript><p class="tl-noscript">This calculator needs JavaScript. To work it out by hand: take your wake-up time, go back by the hours of sleep you want, then go back by the time you need to fall asleep.</p></noscript>
+  <fieldset class="tl-field tl-mode">
+    <legend class="sr-only">What do you know?</legend>
+    <div class="tl-seg well">
+      <label><input type="radio" name="bt-mode" value="wake" checked /><span>I must wake up at</span></label>
+      <label><input type="radio" name="bt-mode" value="now" /><span>I go to bed now</span></label>
+    </div>
+  </fieldset>
+
+  <div class="tl-bed__inputs">
+    <div class="tl-field" id="bt-wake-field">
+      <div class="tl-field__head"><label class="label label--quiet" for="bt-wake">Wake-up time</label></div>
+      <input class="tl-time" id="bt-wake" type="time" value="07:00" step="300" required />
+    </div>
+    <div class="tl-field" id="bt-now-field" hidden>
+      <div class="tl-field__head"><p class="label label--quiet">Bedtime</p></div>
+      <p class="tl-time tl-time--now" id="bt-now">Now</p>
+    </div>
+    <div class="tl-field">
+      <div class="tl-field__head"><label class="label label--quiet" for="bt-sleep">Sleep you want</label><output class="tl-field__value" for="bt-sleep" id="bt-sleep-out">8 h</output></div>
+      <div class="tl-track well"><input class="tl-range" id="bt-sleep" type="range" min="7" max="9" step="0.25" value="8" /></div>
+      <div class="tl-ends" aria-hidden="true"><span>7 h</span><span>9 h</span></div>
+    </div>
+    <div class="tl-field">
+      <div class="tl-field__head"><label class="label label--quiet" for="bt-lat">Falling asleep</label><output class="tl-field__value" for="bt-lat" id="bt-lat-out">15 min</output></div>
+      <div class="tl-track well"><input class="tl-range" id="bt-lat" type="range" min="0" max="60" step="5" value="15" /></div>
+      <div class="tl-ends" aria-hidden="true"><span>0</span><span>60 min</span></div>
+    </div>
+  </div>
+
+  <div class="tl-bed__result">
+    <p class="label" id="bt-out-label">Go to bed at</p>
+    <p class="tl-clock numeral" id="bt-out">10:45 PM</p>
+    <p class="tl-bed__sub" id="bt-sub"></p>
+    <p class="sr-only" id="bt-live" aria-live="polite"></p>
+  </div>
+  <svg class="tl-arc" id="bt-arc" viewBox="0 0 360 142" aria-hidden="true"></svg>
+
+  <div class="tl-alts">
+    <p class="label label--quiet" id="bt-alts-title">Other amounts of sleep</p>
+    <ul class="tl-alts__list" id="bt-alts" role="list" aria-labelledby="bt-alts-title"></ul>
+  </div>
+
+  <div class="tl-notes">
+    <p><strong>No 90-minute cycles here.</strong> Many bedtime calculators count in 90-minute sleep cycles. The US National Heart, Lung, and Blood Institute says a cycle starts over every 80 to 100 minutes, so a count of cycles cannot tell you when yours ends. This calculator counts the sleep you want instead.</p>
+    <p><strong>Keep it steady.</strong> A bedtime helps most when you keep it, and the wake time with it, on most days. <a href="../guides/sleep-consistency.html">Why regular sleep times matter</a></p>
+  </div>
+</div>
+<script>
+(function () {
+  'use strict';
+
+  /* pure:start - the arithmetic, also run by scripts/site/test_tools.py */
+  var Bedtime = (function () {
+    var DAY = 1440, OPTIONS = [7, 7.5, 8, 8.5, 9];
+    // Minutes after midnight, always 0 to 1439: a time before midnight wraps to the evening before.
+    function wrap(m) { return ((Math.round(m) % DAY) + DAY) % DAY; }
+    // "07:00" (an <input type="time"> value) to minutes after midnight; null when it is not a time.
+    function parse(s) {
+      var m = /^(\d{1,2}):(\d{2})(?::\d{2}(?:\.\d+)?)?$/.exec(String(s || ''));
+      if (!m || Number(m[1]) > 23 || Number(m[2]) > 59) return null;
+      return Number(m[1]) * 60 + Number(m[2]);
+    }
+    // Bedtime = wake time - sleep wanted - time to fall asleep.
+    function bedtime(wake, sleepHours, latencyMin) { return wrap(wake - sleepHours * 60 - latencyMin); }
+    // Wake time = bedtime + time to fall asleep + sleep wanted.
+    function wakeTime(bed, sleepHours, latencyMin) { return wrap(bed + latencyMin + sleepHours * 60); }
+    // The row of alternatives: for each amount of sleep, a bedtime (mode "wake") or a wake time (mode "now").
+    function alternatives(mode, ref, latencyMin) {
+      return OPTIONS.map(function (h) {
+        return { hours: h, minutes: mode === 'now' ? wakeTime(ref, h, latencyMin) : bedtime(ref, h, latencyMin) };
+      });
+    }
+    function clock(min, locale) {
+      var d = new Date(2000, 0, 1, Math.floor(min / 60), min % 60);
+      return d.toLocaleTimeString(locale, { hour: 'numeric', minute: '2-digit' });
+    }
+    function duration(hours) {
+      var m = Math.round(hours * 60), h = Math.floor(m / 60), r = m % 60;
+      return r ? (h ? h + ' h ' + r + ' min' : r + ' min') : h + ' h';
+    }
+    return { OPTIONS: OPTIONS, wrap: wrap, parse: parse, bedtime: bedtime, wakeTime: wakeTime,
+             alternatives: alternatives, clock: clock, duration: duration };
+  })();
+  /* pure:end */
+
+  var root = document.getElementById('bt');
+  if (!root || !document.querySelector) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var elWake = $('bt-wake'), elSleep = $('bt-sleep'), elLat = $('bt-lat');
+  var radios = root.querySelectorAll('input[name="bt-mode"]');
+  var mode = 'wake', lastWake = 420, nowTimer = 0, liveTimer = 0, ready = false;
+
+  function fill(input) {
+    var f = (Number(input.value) - Number(input.min)) / (Number(input.max) - Number(input.min));
+    input.style.setProperty('--fill', 'calc(11px + (100% - 22px) * ' + f.toFixed(4) + ')');
+  }
+  // The clock with a smaller day period ("PM"), in the visitor's own 12 or 24 hour style.
+  function clockHTML(min) {
+    var d = new Date(2000, 0, 1, Math.floor(min / 60), min % 60);
+    try {
+      return new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).formatToParts(d).map(function (p) {
+        return p.type === 'dayPeriod' ? '<small>' + p.value + '</small>' : p.value.replace(/</g, '');
+      }).join('').replace(/\s+<small>/, '<small>');
+    } catch (e) { return Bedtime.clock(min); }
+  }
+  // No line break inside a time or a duration ("6:15 AM", "8 h 30 min").
+  function nb(s) { return String(s).replace(/\s/g, '\u00a0'); }
+  function nbDur(h) { return Bedtime.duration(h).replace(/(\d) /g, '$1\u00a0'); }
+  function nowMinutes() { var d = new Date(); return d.getHours() * 60 + d.getMinutes(); }
+
+  function arc(fallFrac, startLabel, endLabel, midLabel) {
+    // A moonlit arc from bedtime to wake time; the first, dotted part is the time to fall asleep.
+    var p = 'M 30 112 A 150 98 0 0 1 330 112';
+    var f = (fallFrac * 100).toFixed(2);
+    var a = Math.PI * (1 - Math.max(fallFrac, 0.0001));
+    var mx = 180 + 150 * Math.cos(a), my = 112 - 98 * Math.sin(a);
+    return '<path class="tl-arc__base" d="' + p + '"/>' +
+      '<path class="tl-arc__fall" d="' + p + '" pathLength="100" stroke-dasharray="' + f + ' 100"/>' +
+      '<path class="tl-arc__sleep" d="' + p + '" pathLength="100" stroke-dasharray="0 ' + f + ' ' + (100 - f).toFixed(2) + ' 0"/>' +
+      (fallFrac > 0 ? '<circle class="tl-arc__dot" cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" r="3"/>' : '') +
+      '<circle class="tl-arc__moon" cx="30" cy="112" r="7"/>' +
+      '<circle class="tl-arc__sun" cx="330" cy="112" r="7"/>' +
+      '<text class="tl-arc__mid" x="180" y="62" text-anchor="middle">' + midLabel + '</text>' +
+      '<text class="tl-arc__end" x="22" y="139" text-anchor="start">' + startLabel + '</text>' +
+      '<text class="tl-arc__end" x="338" y="139" text-anchor="end">' + endLabel + '</text>';
+  }
+
+  function update(quiet) {
+    var sleep = Number(elSleep.value), lat = Number(elLat.value);
+    $('bt-sleep-out').textContent = Bedtime.duration(sleep);
+    $('bt-lat-out').textContent = lat + ' min';
+    elSleep.setAttribute('aria-valuetext', Bedtime.duration(sleep).replace(' h', ' hours').replace(' min', ' minutes'));
+    elLat.setAttribute('aria-valuetext', lat + ' minutes');
+    fill(elSleep); fill(elLat);
+
+    var ref, out, bed, wake;
+    if (mode === 'now') {
+      bed = ref = nowMinutes();
+      wake = out = Bedtime.wakeTime(ref, sleep, lat);
+      $('bt-now').innerHTML = 'Now, ' + clockHTML(ref);
+      $('bt-out-label').textContent = 'Set your alarm for';
+      $('bt-sub').textContent = 'If you go to bed at ' + nb(Bedtime.clock(ref)) + ', with ' + nb(lat + ' min') + ' to fall asleep and ' + nbDur(sleep) + ' of sleep.';
+    } else {
+      var w = Bedtime.parse(elWake.value);
+      if (w === null) w = lastWake; else lastWake = w;
+      ref = wake = w;
+      bed = out = Bedtime.bedtime(w, sleep, lat);
+      $('bt-out-label').textContent = 'Go to bed at';
+      $('bt-sub').textContent = 'For ' + nbDur(sleep) + ' of sleep before a ' + nb(Bedtime.clock(w)) + ' wake-up, with ' + nb(lat + ' min') + ' to fall asleep.';
+    }
+    $('bt-out').innerHTML = clockHTML(out);
+    var said = $('bt-out-label').textContent + ' ' + Bedtime.clock(out) + '.';
+    clearTimeout(liveTimer);
+    if (ready && quiet !== true) liveTimer = setTimeout(function () { if ($('bt-live').textContent !== said) $('bt-live').textContent = said; }, 600);
+    $('bt-arc').innerHTML = arc(lat / (lat + sleep * 60), 'In bed ' + Bedtime.clock(bed), 'Awake ' + Bedtime.clock(wake), Bedtime.duration(sleep) + ' asleep');
+
+    var html = '';
+    Bedtime.alternatives(mode, ref, lat).forEach(function (a) {
+      var on = Math.abs(a.hours - sleep) < 0.01;
+      var said = Bedtime.duration(a.hours).replace(' h', ' hours').replace(' min', ' minutes') +
+        (mode === 'now' ? ' of sleep: wake at ' : ' of sleep: go to bed at ') + Bedtime.clock(a.minutes);
+      html += '<li><button type="button" class="tl-alt' + (on ? ' is-on' : '') + '" aria-pressed="' + on + '" data-h="' + a.hours + '" aria-label="' + said + '">' +
+        '<span class="tl-alt__h" aria-hidden="true">' + Bedtime.duration(a.hours) + '</span>' +
+        '<span class="tl-alt__t" aria-hidden="true">' + clockHTML(a.minutes) + '</span></button></li>';
+    });
+    var list = $('bt-alts'), focused = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.h : null;
+    list.innerHTML = html;
+    if (focused && list.contains(document.activeElement) === false) {
+      var again = list.querySelector('[data-h="' + focused + '"]');
+      if (again) again.focus();
+    }
+  }
+
+  function setMode(m) {
+    mode = m;
+    $('bt-wake-field').hidden = m === 'now';
+    $('bt-now-field').hidden = m !== 'now';
+    clearInterval(nowTimer);
+    if (m === 'now') nowTimer = setInterval(function () { update(true); }, 15000);
+    update();
+  }
+
+  elWake.addEventListener('input', update);
+  elWake.addEventListener('change', update);
+  elSleep.addEventListener('input', update);
+  elLat.addEventListener('input', update);
+  radios.forEach(function (r) { r.addEventListener('change', function () { if (r.checked) setMode(r.value); }); });
+  $('bt-alts').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-h]');
+    if (!b) return;
+    elSleep.value = b.dataset.h;
+    update();
+  });
+  setMode('wake');
+  ready = true;
+})();
+</script>
+    </section>
+    <div class="guide guide--solo">
+      <div class="guide__main">
+        <article class="prose plate">
+<h2 id="how-the-calculator-works">How the calculator works</h2>
+<p>The bedtime is your wake-up time minus the sleep you want minus the time you need to fall asleep.
+If you choose "I go to bed now", it runs the other way: the time now, plus the time to fall asleep, plus the sleep you want, gives the time for your alarm.
+The row under the result shows the same sum for 7 to 9 hours of sleep, so you can see what a shorter or longer night costs.
+Times wrap past midnight in both directions, so a wake-up at 2:00 PM after a night shift works as well as one at 6:30 AM.</p>
+<p>The sleep you choose is time asleep, not time in bed.
+If you often lie awake in the night, add that time to the sleep you want.</p>
+<h2 id="why-it-does-not-count-90-minute-cycles">Why it does not count 90-minute cycles</h2>
+<p>Many bedtime calculators count back in 90-minute sleep cycles and promise that you wake up between two of them.
+The US National Heart, Lung, and Blood Institute says that a cycle starts over every 80 to 100 minutes, and that there are usually four to six cycles a night.
+After five cycles, that range adds up to anything from 400 to 500 minutes, a spread of more than an hour and a half.
+A calculator cannot know where in that range your night falls, so this one does not pretend to.
+It counts the sleep you want.</p>
+<h2 id="how-much-sleep-to-choose">How much sleep to choose</h2>
+<p>The American Academy of Sleep Medicine and the Sleep Research Society advise adults to sleep 7 hours or more a night on a regular basis.
+They add that more than 9 hours may be right for young adults, for people who are recovering from sleep debt, and for people who are ill.
+Need also differs between people: when young men in one study could stay in bed for 12 hours a night, their sleep settled between 7.3 and 9.3 hours.
+If you often feel sleepy on 7 hours, choose more.</p>
+<h2 id="keep-the-same-wake-up-time">Keep the same wake-up time</h2>
+<p>A bedtime works best as part of a steady pattern.
+In a UK study of about 61,000 adults, regular sleep times predicted a lower risk of death more strongly than sleep length did, although a study like this shows a link, not a cause.
+The most regular fifth of people fell asleep and woke up within about one-hour windows on most days.
+So pick a wake-up time you can keep, and let the bedtime follow it.
+The <a href="../guides/sleep-consistency.html">sleep consistency guide</a> explains the study.</p>
+<h2 id="a-bedtime-that-adjusts-itself">A bedtime that adjusts itself</h2>
+<p>Sleep Stats does this every evening from your Apple Watch.
+It sets how long you should sleep tonight, adds time when you carry sleep debt from the last 14 days, and counts back from your wake time to a bedtime.
+To check your own debt by hand, use the <a href="sleep-debt-calculator.html">sleep debt calculator</a>.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep" rel="noopener">National Heart, Lung, and Blood Institute. How sleep works - sleep phases and stages (last updated March 24, 2022).</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/" rel="noopener">Watson, N. F., et al. (2015). Recommended amount of sleep for a healthy adult - a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep, 38(6), 843-844.</a></li>
+            <li><a href="https://doi.org/10.1038/srep35812" rel="noopener">Kitamura, S., et al. (2016). Estimating individual optimal sleep duration and potential sleep debt. Scientific Reports, 6, 35812.</a></li>
+            <li><a href="https://doi.org/10.1093/sleep/zsad253" rel="noopener">Windred, D. P., Burns, A. C., Lane, J. M., Saxena, R., Rutter, M. K., Cain, S. W., Phillips, A. J. K. (2024). Sleep regularity is a stronger predictor of mortality risk than sleep duration - a prospective cohort study. Sleep, 47(1), zsad253.</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/">Guides</a>
+        <a href="../tools/" aria-current="page">Tools</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>

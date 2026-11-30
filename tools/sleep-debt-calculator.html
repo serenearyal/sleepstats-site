@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0c1c" />
+<title>Sleep debt calculator - Sleep Stats</title>
+<meta name="description" content="Add up your sleep debt over the last 7 or 14 nights against your own sleep target. See how high it is and a realistic plan to pay it back. Free, private." />
+<link rel="canonical" href="https://sleepstats.app/tools/sleep-debt-calculator" />
+<meta name="apple-itunes-app" content="app-id=6745151137" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Sleep Stats" />
+<meta property="og:url" content="https://sleepstats.app/tools/sleep-debt-calculator" />
+<meta property="og:title" content="Sleep debt calculator - Sleep Stats" />
+<meta property="og:description" content="Add up your sleep debt over the last 7 or 14 nights against your own sleep target. See how high it is and a realistic plan to pay it back. Free, private." />
+<meta property="og:image" content="https://sleepstats.app/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Sleep debt calculator - Sleep Stats" />
+<meta name="twitter:description" content="Add up your sleep debt over the last 7 or 14 nights against your own sleep target. See how high it is and a realistic plan to pay it back. Free, private." />
+<meta name="twitter:image" content="https://sleepstats.app/img/og.jpg" />
+<meta name="twitter:image:alt" content="Sleep Stats on iPhone and Apple Watch: a moon and a sleep score of 92, with recovery and strain dials." />
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="../img/app-icon-512.png" />
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+<link rel="preload" href="../fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Sleep debt calculator",
+      "description": "Add up your sleep debt over the last 7 or 14 nights against your own sleep target. See how high it is and a realistic plan to pay it back. Free, private.",
+      "url": "https://sleepstats.app/tools/sleep-debt-calculator",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sleep Stats",
+        "url": "https://sleepstats.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sleepstats.app/img/app-icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sleep Stats",
+          "item": "https://sleepstats.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://sleepstats.app/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sleep debt calculator",
+          "item": "https://sleepstats.app/tools/sleep-debt-calculator"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Made by scripts/site/build.py from scripts/site/content. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"><canvas data-sky></canvas></div>
+
+<header class="nav float">
+  <a class="brand" href="../index.html" aria-label="Sleep Stats home">
+    <img src="../img/logo.png" width="28" height="28" alt="" />
+    <span>Sleep Stats</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="../index.html#instruments">Instruments</a></li>
+      <li><a href="../index.html#bedtime">Bedtime</a></li>
+      <li><a href="../index.html#privacy">Privacy</a></li>
+      <li><a href="../faq.html">FAQ</a></li>
+      <li><a href="../guides/">Guides</a></li>
+      <li><a href="../tools/" aria-current="page">Tools</a></li>
+    </ul>
+  </nav>
+  <a class="btn-gold nav__cta" href="https://apps.apple.com/app/id6745151137">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+    <span class="nav__cta-long">Get the app</span><span class="nav__cta-short">Get</span>
+  </a>
+  <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="crumb" href="./"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>All tools</a>
+      <p class="label">Free tool</p>
+      <h1 class="display">Sleep debt calculator</h1>
+      <p class="lede">Sleep debt is your sleep target minus the sleep you got, added up night by night, and a long night takes some of it away.
+Set your target, move each night to the hours you slept, and the total, its level and a plan to pay it back update as you go.
+Nothing you enter leaves this page.</p>
+      <div class="meta">
+        <span>Published &middot; November 29, 2026</span>
+        <a href="#sources">6 sources</a>
+      </div>
+    </header>
+
+    <section class="tool raised" aria-label="Sleep debt calculator">
+<div class="tl tl-debt" id="sd">
+  <noscript><p class="tl-noscript">This calculator needs JavaScript. The method is below, so you can also add up your nights by hand.</p></noscript>
+  <div class="tl-grid">
+    <div class="tl-inputs">
+      <div class="tl-settings">
+        <div class="tl-field">
+          <label class="label label--quiet" for="sd-target">Target a night</label>
+          <div class="tl-select well">
+            <select id="sd-target">
+              <option value="7">7 h</option>
+              <option value="7.5">7 h 30 min</option>
+              <option value="8" selected>8 h</option>
+              <option value="8.5">8 h 30 min</option>
+              <option value="9">9 h</option>
+            </select>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <fieldset class="tl-field">
+          <legend class="label label--quiet">Nights to count</legend>
+          <div class="tl-seg well">
+            <label><input type="radio" name="sd-count" value="7" checked /><span>Last 7</span></label>
+            <label><input type="radio" name="sd-count" value="14" /><span>Last 14</span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="tl-all">
+        <div class="tl-night tl-night--all">
+          <label for="sd-all"><span class="tl-night__day">Same</span><span class="tl-night__date">all nights</span></label>
+          <div class="tl-track well"><input class="tl-range" id="sd-all" type="range" min="0" max="12" step="0.25" value="7" /></div>
+          <output for="sd-all" id="sd-all-out">7 h</output>
+        </div>
+      </div>
+
+      <p class="tl-hint" id="sd-hint">Then move each night to the sleep you got. The gold tick on each line is your target.</p>
+      <ol class="tl-nights" id="sd-nights" aria-label="Sleep each night, from last night back" aria-describedby="sd-hint"></ol>
+
+      <div class="tl-peek" aria-hidden="true"><span id="sd-peek-total">7 h</span><span class="tl-peek__level" id="sd-peek-level">High</span></div>
+    </div>
+
+    <div class="tl-out">
+      <p class="label" id="sd-kind">Sleep debt &middot; last 7 nights</p>
+      <p class="tl-big numeral" id="sd-total">7<small>h</small></p>
+      <p class="tl-level" id="sd-level"><span class="tl-dot"></span><span id="sd-level-word">High</span></p>
+
+      <div class="tl-meter">
+        <div class="tl-meter__bar well"><span class="tl-meter__fill" id="sd-fill"></span><span id="sd-marks"></span></div>
+        <div class="tl-meter__scale" id="sd-scale" aria-hidden="true"></div>
+        <p class="tl-fine" id="sd-scale-note"></p>
+      </div>
+
+      <figure class="tl-chart">
+        <svg id="sd-chart" viewBox="0 0 320 150" role="img" aria-labelledby="sd-chart-title"><title id="sd-chart-title">Each night against your target</title></svg>
+        <figcaption class="tl-legend" aria-hidden="true">
+          <span><i class="tl-key tl-key--slept"></i>Slept</span>
+          <span><i class="tl-key tl-key--short"></i>Short of target</span>
+          <span><i class="tl-key tl-key--extra"></i>Extra</span>
+          <span><i class="tl-key tl-key--target"></i>Target</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="tl-after">
+    <div class="tl-plan">
+      <h2 class="tl-plan__title">A realistic way back</h2>
+      <p id="sd-plan"></p>
+      <p class="tl-fine"><a href="../guides/sleep-debt.html">What the research says about paying sleep debt back</a></p>
+    </div>
+
+    <div class="tl-actions">
+      <button class="tl-btn" type="button" id="sd-copy">Copy result</button>
+      <button class="tl-btn" type="button" id="sd-share">Copy share link</button>
+    </div>
+    <p class="tl-status" id="sd-status" role="status"></p>
+    <p class="tl-fine">Your nights stay in this page. A share link keeps them after the # sign, which the browser never sends to a server.</p>
+    <p class="sr-only" id="sd-live" aria-live="polite"></p>
+  </div>
+</div>
+<script>
+(function () {
+  'use strict';
+
+  /* pure:start - the arithmetic, also run by scripts/site/test_tools.py */
+  var SleepDebt = (function () {
+    var LIMITS_14 = [5, 10, 15];   // the app's limits for 14 nights: moderate, high, critical
+    var SCALE_14 = 16;             // the app's bar runs from 0 to 16 h
+    var MAX = 12, TARGETS = [7, 7.5, 8, 8.5, 9], COUNTS = [7, 14];
+
+    // The app's rule: the sum over the nights of target minus slept. A long night counts
+    // against the debt. A night at 0 h has no record and is left out.
+    function total(target, nights) {
+      var debt = 0, counted = 0;
+      for (var i = 0; i < nights.length; i++) {
+        if (nights[i] > 0) { debt += target - nights[i]; counted++; }
+      }
+      return { debt: debt, counted: counted };
+    }
+    // The 14-night limits, scaled to the number of nights (half for 7 nights).
+    function limits(n) { return LIMITS_14.map(function (x) { return x * n / 14; }); }
+    function scale(n) { return SCALE_14 * n / 14; }
+    function level(debt, n, counted) {
+      if (!counted) return 'none';
+      if (debt < 0) return 'surplus';
+      var l = limits(n);
+      if (debt < l[0]) return 'ontrack';
+      if (debt < l[1]) return 'moderate';
+      if (debt < l[2]) return 'high';
+      return 'critical';
+    }
+    // Pay back with 30 to 60 extra minutes a night: the fewest and the most nights that takes.
+    function plan(debt, n, counted) {
+      var lv = level(debt, n, counted);
+      var owe = (lv === 'none' || lv === 'surplus') ? 0 : debt;
+      return { level: lv, lo: Math.ceil(owe / 1), hi: Math.ceil(owe / 0.5) };
+    }
+    // Hours as whole hours and minutes, sign dropped.
+    function hm(hours) {
+      var m = Math.round(Math.abs(hours) * 60);
+      return { h: Math.floor(m / 60), m: m % 60 };
+    }
+    function hmText(hours, short) {
+      var t = hm(hours);
+      if (t.m === 0) return t.h + ' h';
+      if (t.h === 0) return t.m + (short ? ' m' : ' min');
+      return t.h + ' h ' + t.m + (short ? ' m' : ' min');
+    }
+    function quarter(x) { return Math.round(x * 4) / 4; }
+    function encode(target, nights) { return 't=' + target + '&n=' + nights.join(','); }
+    // Reads "#t=8&n=7,6.5,..." back; null when anything is off.
+    function decode(hash) {
+      var q = String(hash || '').replace(/^#/, ''), t = null, n = null;
+      q.split('&').forEach(function (pair) {
+        var kv = pair.split('=');
+        if (kv[0] === 't') t = Number(kv[1]);
+        if (kv[0] === 'n') n = (kv[1] || '').split(',');
+      });
+      if (TARGETS.indexOf(t) < 0 || !n || COUNTS.indexOf(n.length) < 0) return null;
+      var nights = [];
+      for (var i = 0; i < n.length; i++) {
+        if (n[i] === '' || !isFinite(Number(n[i]))) return null;
+        nights.push(Math.min(MAX, Math.max(0, quarter(Number(n[i])))));
+      }
+      return { target: t, nights: nights };
+    }
+    return { MAX: MAX, TARGETS: TARGETS, total: total, limits: limits, scale: scale, level: level,
+             plan: plan, hm: hm, hmText: hmText, encode: encode, decode: decode };
+  })();
+  /* pure:end */
+
+  var root = document.getElementById('sd');
+  if (!root || !document.querySelector) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var WORDS = { none: 'No nights yet', surplus: 'Surplus', ontrack: 'On track', moderate: 'Moderate', high: 'High', critical: 'Critical' };
+  var COLORS = { none: 'var(--silver-500)', surplus: 'var(--mint)', ontrack: 'var(--green)', moderate: 'var(--yellow)', high: 'var(--orange)', critical: 'var(--rose)' };
+
+  var state = { target: 8, count: 7, nights: [] };
+  for (var i = 0; i < 14; i++) state.nights.push(7);
+  var fromLink = SleepDebt.decode(location.hash);
+  if (fromLink) {
+    state.target = fromLink.target;
+    state.count = fromLink.nights.length;
+    fromLink.nights.forEach(function (h, k) { state.nights[k] = h; });
+  }
+
+  var elTarget = $('sd-target'), elAll = $('sd-all'), elList = $('sd-nights');
+  var radios = root.querySelectorAll('input[name="sd-count"]');
+  elTarget.value = String(state.target);
+  radios.forEach(function (r) { r.checked = Number(r.value) === state.count; });
+
+  // A night's label: its weekday, counted back from last night on this device's calendar.
+  function nightDate(k) { var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - 1 - k); return d; }
+  function weekday(d, form) { try { return d.toLocaleDateString(undefined, { weekday: form }); } catch (e) { return ''; } }
+  function shortDate(d) { try { return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' }); } catch (e) { return ''; } }
+
+  function fill(input) {
+    var f = (Number(input.value) - Number(input.min)) / (Number(input.max) - Number(input.min));
+    input.style.setProperty('--fill', 'calc(11px + (100% - 22px) * ' + f.toFixed(4) + ')');
+  }
+  function nightText(h) { return h > 0 ? SleepDebt.hmText(h, true) : 'No data'; }
+  function spoken(h) {
+    if (!(h > 0)) return 'no data, not counted';
+    var t = SleepDebt.hm(h);
+    return t.h + (t.h === 1 ? ' hour' : ' hours') + (t.m ? ' ' + t.m + ' minutes' : '');
+  }
+
+  var rows = [];
+  for (var k = 0; k < 14; k++) {
+    var d = nightDate(k);
+    var li = document.createElement('li');
+    li.className = 'tl-night';
+    var id = 'sd-n' + k;
+    li.innerHTML =
+      '<label for="' + id + '"><span class="tl-night__day">' + weekday(d, 'short') + '</span>' +
+      '<span class="tl-night__date">' + (k === 0 ? 'last night' : shortDate(d)) + '</span></label>' +
+      '<div class="tl-track well"><input class="tl-range" id="' + id + '" type="range" min="0" max="12" step="0.25" /></div>' +
+      '<output for="' + id + '"></output>';
+    var input = li.querySelector('input');
+    input.setAttribute('aria-label', weekday(d, 'long') + (k === 0 ? ', last night' : ', ' + shortDate(d)));
+    input.value = String(state.nights[k]);
+    input.dataset.k = String(k);
+    elList.appendChild(li);
+    rows.push({ li: li, input: input, out: li.querySelector('output') });
+  }
+
+  function paintRow(r) {
+    var h = Number(r.input.value);
+    r.out.textContent = nightText(h);
+    r.input.setAttribute('aria-valuetext', spoken(h));
+    r.li.classList.toggle('is-skip', !(h > 0));
+    r.li.style.setProperty('--tick', (state.target / SleepDebt.MAX).toFixed(4));
+    fill(r.input);
+  }
+
+  function nightsShown() { return state.nights.slice(0, state.count); }
+
+  function chart(nights, target, lv) {
+    // Oldest on the left, last night on the right.
+    var W = 320, H = 150, x0 = 30, x1 = 314, top = 12, base = 118, ymax = SleepDebt.MAX;
+    var y = function (h) { return base - (base - top) * Math.min(h, ymax) / ymax; };
+    var n = nights.length, step = (x1 - x0) / n, bw = Math.min(22, step * 0.62);
+    var s = '<title id="sd-chart-title">Each night against your ' + SleepDebt.hmText(target) + ' target</title>';
+    [0, 4, 8, 12].forEach(function (h) {
+      s += '<line class="tl-grid-line" x1="' + x0 + '" x2="' + x1 + '" y1="' + y(h) + '" y2="' + y(h) + '"/>';
+      s += '<text class="tl-axis" x="' + (x0 - 8) + '" y="' + (y(h) + 4) + '" text-anchor="end">' + h + '</text>';
+    });
+    for (var j = 0; j < n; j++) {
+      var k = n - 1 - j, h = nights[k];
+      var cx = x0 + step * (j + 0.5), bx = (cx - bw / 2).toFixed(1);
+      var d = nightDate(k);
+      var lab = k === 0 ? weekday(d, 'short') : weekday(d, 'narrow');
+      s += '<text class="tl-axis' + (k === 0 ? ' tl-axis--now' : '') + '" x="' + cx.toFixed(1) + '" y="' + (base + 20) + '" text-anchor="middle">' + lab + '</text>';
+      if (!(h > 0)) {
+        s += '<line class="tl-bar-none" x1="' + (cx - bw / 2).toFixed(1) + '" x2="' + (cx + bw / 2).toFixed(1) + '" y1="' + (base - 2) + '" y2="' + (base - 2) + '"/>';
+        continue;
+      }
+      var low = Math.min(h, target);
+      s += '<rect class="tl-bar" x="' + bx + '" y="' + y(low).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + (base - y(low)).toFixed(1) + '" rx="3"/>';
+      if (h < target) {
+        s += '<rect class="tl-bar-short" x="' + bx + '" y="' + y(target).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + (y(h) - y(target)).toFixed(1) + '" rx="3"/>';
+      } else if (h > target) {
+        s += '<rect class="tl-bar-extra" x="' + bx + '" y="' + y(h).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + (y(target) - y(h)).toFixed(1) + '" rx="3"/>';
+      }
+    }
+    s += '<line class="tl-target" x1="' + x0 + '" x2="' + x1 + '" y1="' + y(target).toFixed(1) + '" y2="' + y(target).toFixed(1) + '"/>';
+    s += '<line class="tl-baseline" x1="' + x0 + '" x2="' + x1 + '" y1="' + base + '" y2="' + base + '"/>';
+    return s;
+  }
+
+  function nightsWord(c) { return c === 1 ? '1 night' : c + ' nights'; }
+
+  function planText(p, res) {
+    if (p.level === 'none') return 'Move at least one night above 0 h to see your result. A night at 0 h counts as a night with no record, as in the app.';
+    if (p.level === 'surplus') return 'You slept more than your target on these nights, so there is nothing to pay back. If you still feel sleepy on most days, your target may be too low.';
+    if (p.level === 'ontrack') {
+      return res.debt === 0
+        ? 'You are on track: these nights match your target. Keep your bedtime and wake time steady.'
+        : 'You are on track. A small balance like this clears with a little extra sleep on a few nights. Keep your wake time steady.';
+    }
+    var weeks = p.lo >= 7 ? ' (' + Math.max(1, Math.round(p.lo / 7)) + ' to ' + Math.max(1, Math.round(p.hi / 7)) + ' weeks)' : '';
+    var t = 'Go to bed 30 to 60 minutes earlier on most nights for about ' + p.lo + ' to ' + p.hi + ' nights' + weeks +
+      ', and keep your wake time the same. Do not count on one long lie-in: in lab studies, one long night or a free weekend did not undo a run of short nights, so see this as the least it takes.';
+    if (p.level === 'critical') t += ' This is a large debt. Do not drive when you are short of sleep.';
+    return t;
+  }
+
+  var liveTimer = 0, linkDirty = !!fromLink;
+
+  function update(fromUser) {
+    var nights = nightsShown();
+    var res = SleepDebt.total(state.target, nights);
+    var lv = SleepDebt.level(res.debt, state.count, res.counted);
+    var p = SleepDebt.plan(res.debt, state.count, res.counted);
+    var t = SleepDebt.hm(res.debt);
+
+    rows.forEach(function (r, k) { r.li.hidden = k >= state.count; paintRow(r); });
+    root.style.setProperty('--lv', COLORS[lv]);
+
+    var surplus = lv === 'surplus';
+    $('sd-kind').innerHTML = (surplus ? 'Sleep surplus' : 'Sleep debt') + ' &middot; ' +
+      (res.counted && res.counted < state.count ? nightsWord(res.counted) + ' of the last ' + state.count : 'last ' + state.count + ' nights');
+    $('sd-total').innerHTML = !res.counted ? '-'
+      : (t.h || !t.m ? t.h + '<small>h</small>' : '') + (t.m ? (t.h ? ' ' : '') + t.m + '<small>min</small>' : '');
+    $('sd-level-word').textContent = WORDS[lv];
+    $('sd-peek-total').textContent = res.counted ? (surplus ? 'Surplus ' : 'Debt ') + SleepDebt.hmText(res.debt) : 'No nights yet';
+    $('sd-peek-level').textContent = res.counted ? WORDS[lv] : '';
+
+    // The bar: 0 to 16 h for 14 nights, 0 to 8 h for 7 nights.
+    var max = SleepDebt.scale(state.count), lim = SleepDebt.limits(state.count);
+    $('sd-fill').style.width = (res.counted && res.debt > 0 ? Math.min(res.debt, max) / max * 100 : 0) + '%';
+    var marks = '', scale = '';
+    lim.forEach(function (x) { marks += '<i class="tl-meter__mark" style="left:' + (x / max * 100) + '%"></i>'; });
+    [0].concat(lim).forEach(function (x, idx, all) {
+      scale += '<span' + (idx === 0 ? ' class="is-first"' : '') + ' style="left:' + (x / max * 100) + '%">' +
+        (x % 1 ? x.toFixed(1) : x) + (idx === all.length - 1 ? ' h' : '') + '</span>';
+    });
+    $('sd-marks').innerHTML = marks;
+    $('sd-scale').innerHTML = scale;
+    $('sd-scale-note').textContent = state.count === 7
+      ? 'For 7 nights the limits are half of the 14-night limits the app uses: on track under 2.5 h, moderate from 2.5 h, high from 5 h, critical from 7.5 h.'
+      : 'The app\'s limits for 14 nights: on track under 5 h, moderate from 5 h, high from 10 h, critical from 15 h.';
+
+    $('sd-chart').innerHTML = chart(nights, state.target, lv);
+    $('sd-plan').textContent = planText(p, res);
+
+    if (fromUser) {
+      // An old share link no longer matches the inputs: drop it from the address bar (no request is made).
+      if (linkDirty && history.replaceState) { history.replaceState(null, '', location.pathname + location.search); linkDirty = false; }
+      clearTimeout(liveTimer);
+      liveTimer = setTimeout(function () { $('sd-live').textContent = summaryLine(res, lv); }, 600);
+      $('sd-status').textContent = '';
+    }
+  }
+
+  function summaryLine(res, lv) {
+    if (!res.counted) return 'No nights entered.';
+    return (lv === 'surplus' ? 'Sleep surplus ' : 'Sleep debt ') + SleepDebt.hmText(res.debt) + ', ' + WORDS[lv].toLowerCase() + '.';
+  }
+
+  function shareLink() { return location.href.split('#')[0] + '#' + SleepDebt.encode(state.target, nightsShown()); }
+
+  function resultText() {
+    var nights = nightsShown(), res = SleepDebt.total(state.target, nights);
+    var lv = SleepDebt.level(res.debt, state.count, res.counted);
+    var lines = [
+      !res.counted ? 'Sleep debt: no nights entered.'
+        : (lv === 'surplus' ? 'Sleep surplus' : 'Sleep debt') + ' over the last ' + state.count + ' nights: ' + SleepDebt.hmText(res.debt) +
+          ' (' + WORDS[lv].toLowerCase() + (state.count === 7 ? ', 7-night limits' : '') + ').',
+      'Target: ' + SleepDebt.hmText(state.target) + ' a night. Nights from last night back: ' + nights.map(function (h) { return h > 0 ? SleepDebt.hmText(h) : 'no data'; }).join(', ') + '.',
+      'Plan: ' + planText(SleepDebt.plan(res.debt, state.count, res.counted), res),
+      'Sleep debt calculator: ' + shareLink()
+    ];
+    return lines.join('\n');
+  }
+
+  function copy(text, done) {
+    var ok = function () { $('sd-status').textContent = done; };
+    var fallback = function () {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); ok(); } catch (e) { $('sd-status').textContent = 'Copy did not work. Select the address bar to copy the link.'; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(ok, fallback);
+    else fallback();
+  }
+
+  elList.addEventListener('input', function (e) {
+    var k = Number(e.target.dataset.k);
+    state.nights[k] = Number(e.target.value);
+    update(true);
+  });
+  elAll.addEventListener('input', function () {
+    var h = Number(elAll.value);
+    for (var k = 0; k < 14; k++) { state.nights[k] = h; rows[k].input.value = String(h); }
+    paintAll();
+    update(true);
+  });
+  elTarget.addEventListener('change', function () { state.target = Number(elTarget.value); update(true); });
+  radios.forEach(function (r) {
+    r.addEventListener('change', function () { if (r.checked) { state.count = Number(r.value); update(true); } });
+  });
+  $('sd-copy').addEventListener('click', function () { copy(resultText(), 'Result copied.'); });
+  $('sd-share').addEventListener('click', function () {
+    var link = shareLink();
+    if (history.replaceState) history.replaceState(null, '', link);
+    linkDirty = true;
+    copy(link, 'Link copied. Anyone who opens it sees these nights.');
+  });
+
+  function paintAll() {
+    var all = Number(elAll.value);
+    $('sd-all-out').textContent = nightText(all);
+    elAll.setAttribute('aria-valuetext', spoken(all));
+    fill(elAll);
+  }
+  // "Every night" starts at last night's value.
+  elAll.value = String(state.nights[0]);
+  paintAll();
+  update(false);
+})();
+</script>
+    </section>
+    <div class="guide guide--solo">
+      <div class="guide__main">
+        <article class="prose plate">
+<h2 id="how-the-calculator-counts">How the calculator counts</h2>
+<p>For each night it takes your target minus the sleep you got, then it adds up the last 7 or 14 nights.
+A short night adds to the debt, and a long night takes some away.
+With a target of 8 hours, five nights of 7 hours and two nights of 8 hours 30 minutes give 5 hours of debt minus 1 hour of extra sleep: 4 hours.</p>
+<p>A night at 0 h counts as a night with no record and is left out.</p>
+<p>The level words use the same limits as the Sleep Stats app for 14 nights: under 5 hours is on track, 5 to 10 hours is moderate, 10 to 15 hours is high, and 15 hours or more is critical.
+Below 0 is a surplus.
+For 7 nights the limits are cut in half.
+These limits make the number easy to read; they are not medical cut-offs.</p>
+<h2 id="why-the-plan-is-spread-over-many-nights">Why the plan is spread over many nights</h2>
+<p>Lab studies show that sleep debt goes away slowly.
+After a week of 5 or 7 hours in bed, 3 nights of 8 hours did not bring reaction speed back.
+After 5 nights of 4 hours, one night of 10 hours in bed did not restore attention fully.
+People who slept about 1 hour a night less than they needed took 4 days of long sleep to repay that hour.
+And in a weekend study, a free weekend did not protect against the next short week.</p>
+<p>So the calculator suggests 30 to 60 extra minutes on most nights, over enough nights to cover the total, with a steady wake time.
+Treat that count as the least it takes.
+The <a href="../guides/sleep-debt.html">sleep debt guide</a> has the details of each study.</p>
+<h2 id="the-limits-of-the-number">The limits of the number</h2>
+<ul>
+<li><strong>Your target is an estimate.</strong> The American Academy of Sleep Medicine and the Sleep Research Society advise 7 hours or more for adults, and more than 9 may be right for people who are recovering from sleep debt.
+  When young men in one study could stay in bed for 12 hours, their sleep settled between 7.3 and 9.3 hours.</li>
+<li><strong>Count sleep, not time in bed.</strong> A watch sometimes counts lying still and awake as sleep: in Apple's own test it missed about a fifth to a quarter of real wake time.
+  So a watch can show a little less debt than you really have.</li>
+<li><strong>The window is a choice.</strong> The research sets no official window; 14 days is a practical one.</li>
+</ul>
+<p>If you sleep enough hours and still feel very sleepy in the day, talk to a doctor.</p>
+<h2 id="let-your-watch-count-it">Let your watch count it</h2>
+<p>Sleep Stats counts your sleep debt over the last 14 days from the sleep your Apple Watch records, with these same levels, so there is nothing to type in.
+Its bedtime for tonight adds time for that debt.
+To plan tonight by hand, use the <a href="bedtime-calculator.html">bedtime calculator</a>.</p>
+        <section class="prose__sources" id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/12603781/" rel="noopener">Belenky, G., et al. (2003). Patterns of performance degradation and restoration during sleep restriction and subsequent recovery - a sleep dose-response study. Journal of Sleep Research, 12(1), 1-12.</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2910531/" rel="noopener">Banks, S., Van Dongen, H. P., Maislin, G., Dinges, D. F. (2010). Neurobehavioral dynamics following chronic sleep restriction - dose-response effects of one night for recovery. Sleep, 33(8), 1013-1026.</a></li>
+            <li><a href="https://doi.org/10.1038/srep35812" rel="noopener">Kitamura, S., et al. (2016). Estimating individual optimal sleep duration and potential sleep debt. Scientific Reports, 6, 35812.</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/30827911/" rel="noopener">Depner, C. M., et al. (2019). Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep. Current Biology, 29(6), 957-967.</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/" rel="noopener">Watson, N. F., et al. (2015). Recommended amount of sleep for a healthy adult - a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep, 38(6), 843-844.</a></li>
+            <li><a href="https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf" rel="noopener">Apple (2025). Estimating sleep stages from Apple Watch (updated October 2025).</a></li>
+          </ol>
+        </section>
+        </article>
+        <p class="guide__note"><strong>Not medical advice.</strong> This page is general information about sleep. It does not diagnose or treat any condition. Sleep Stats is a wellness app, not a medical device. Ask a doctor about any health concern.</p>
+        <aside class="site-cta raised" aria-labelledby="cta-title">
+          <img class="site-cta__icon" src="../img/apple-touch-icon.png" width="64" height="64" loading="lazy" decoding="async" alt="" />
+          <div class="site-cta__text">
+            <h2 class="title" id="cta-title">Read your own nights.</h2>
+            <p>Sleep Stats turns the sleep your Apple Watch records into a sleep score, recovery, strain and a bedtime for tonight. 3 days of full access free, then pay once. Your health data stays on your iPhone.</p>
+          </div>
+          <a class="btn-gold site-cta__btn" href="https://apps.apple.com/app/id6745151137">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.7-1-2.7-4.1zM14.4 5.5c.6-.8 1.1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.3z" fill="currentColor"/></svg>
+            <span class="btn-gold__text"><span class="btn-gold__small">Download on the</span>App Store</span>
+          </a>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <hr class="hairline" />
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html" aria-label="Sleep Stats home"><img src="../img/logo.png" width="28" height="28" alt="" /><span>Sleep Stats</span></a>
+        <p>A sleep observatory for the Apple Watch you already own. Made with care for the quiet hours.</p>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Product</h2>
+        <a href="../index.html#instruments">Instruments</a>
+        <a href="../index.html#stages">Stages</a>
+        <a href="../index.html#bedtime">Smart bedtime</a>
+        <a href="../index.html#almanac">Almanac</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Help</h2>
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Learn</h2>
+        <a href="../guides/">Guides</a>
+        <a href="../tools/" aria-current="page">Tools</a>
+      </div>
+      <div class="footer__col">
+        <h2 class="label label--quiet">Works with</h2>
+        <p>iPhone, iOS 17 or later<br />Apple Watch, watchOS 10 or later<br />Apple Health</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Sleep Stats. All rights reserved.</span>
+      <span>Your nights stay on your iPhone.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>
